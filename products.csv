@@ -1,0 +1,1001 @@
+product_id,sku,product_name,category,brand,price,currency,stock_quantity,supplier_country,is_active,created_at
+1,SKU-00001,Laptop Model 01,Electronics,Northstar,960.94,EUR,379,France,True,2026-04-05
+2,SKU-00002,Chair Model 01,Home,Brightway,185.44,EUR,44,Italy,False,2026-01-01
+3,SKU-00003,T-shirt Model 01,Clothing,Everline,27.96,EUR,258,Italy,True,2026-09-07
+4,SKU-00004,Yoga Mat Model 01,Sports,Brightway,180.42,EUR,214,India,False,2026-10-09
+5,SKU-00005,Pan Model 01,Kitchen,Northstar,203.31,EUR,388,India,False,2026-06-09
+6,SKU-00006,Monitor Model 01,Electronics,Novara,237.44,EUR,52,Germany,False,2026-02-12
+7,SKU-00007,Table Model 01,Home,Brightway,212.64,EUR,135,Germany,False,2026-09-04
+8,SKU-00008,Jeans Model 01,Clothing,Oakwell,243.41,EUR,40,Italy,True,2026-11-20
+9,SKU-00009,Football Model 01,Sports,Novara,221.94,EUR,295,India,True,2026-01-22
+10,SKU-00010,Pot Model 01,Kitchen,Novara,60.84,EUR,40,India,True,2026-07-09
+11,SKU-00011,Keyboard Model 01,Electronics,Novara,682.85,EUR,83,France,True,2026-04-22
+12,SKU-00012,Lamp Model 01,Home,Northstar,70.41,EUR,311,India,True,2026-03-15
+13,SKU-00013,Jacket Model 01,Clothing,Brightway,97.97,EUR,112,France,True,2026-04-27
+14,SKU-00014,Tennis Racket Model 01,Sports,Novara,12.86,EUR,205,France,True,2026-04-19
+15,SKU-00015,Plate Model 01,Kitchen,Novara,219.71,EUR,108,China,False,2026-11-15
+16,SKU-00016,Mouse Model 01,Electronics,Everline,218.59,EUR,126,Italy,True,2026-12-19
+17,SKU-00017,Shelf Model 01,Home,Brightway,109.97,EUR,204,France,True,2026-03-17
+18,SKU-00018,Sweater Model 01,Clothing,Northstar,125.91,EUR,440,Germany,True,2026-11-06
+19,SKU-00019,Water Bottle Model 01,Sports,Oakwell,199.06,EUR,305,Germany,False,2026-07-20
+20,SKU-00020,Cup Model 01,Kitchen,Brightway,249.05,EUR,128,Italy,True,2026-11-24
+21,SKU-00021,Headphones Model 01,Electronics,Brightway,176.25,EUR,384,France,True,2026-02-10
+22,SKU-00022,Mirror Model 01,Home,Oakwell,111.52,EUR,1,France,True,2026-09-04
+23,SKU-00023,Socks Model 01,Clothing,Novara,218.28,EUR,430,Italy,True,2026-03-12
+24,SKU-00024,Backpack Model 01,Sports,Brightway,191.82,EUR,488,Italy,True,2026-10-11
+25,SKU-00025,Knife Set Model 01,Kitchen,Northstar,124.71,EUR,475,France,True,2026-04-02
+26,SKU-00026,Tablet Model 01,Electronics,Brightway,365.1,EUR,484,Germany,True,2026-12-16
+27,SKU-00027,Clock Model 01,Home,Brightway,204.93,EUR,392,India,True,2026-11-16
+28,SKU-00028,Shirt Model 01,Clothing,Everline,236.98,EUR,135,Italy,False,2026-04-18
+29,SKU-00029,Running Shoes Model 01,Sports,Everline,190.04,EUR,365,France,False,2026-11-21
+30,SKU-00030,Blender Model 01,Kitchen,Brightway,96.49,EUR,231,Germany,True,2026-04-03
+31,SKU-00031,Router Model 01,Electronics,Brightway,510.44,EUR,283,India,True,2026-01-03
+32,SKU-00032,Curtain Model 01,Home,Northstar,178.42,EUR,117,Germany,True,2026-06-03
+33,SKU-00033,Shorts Model 01,Clothing,Novara,130.97,EUR,342,China,True,2026-09-05
+34,SKU-00034,Resistance Band Model 01,Sports,Brightway,182.22,EUR,295,China,True,2026-08-26
+35,SKU-00035,Toaster Model 01,Kitchen,Northstar,104.73,EUR,49,China,True,2026-07-14
+36,SKU-00036,Webcam Model 01,Electronics,Northstar,703.2,EUR,344,Germany,True,2026-07-24
+37,SKU-00037,Rug Model 01,Home,Northstar,88.13,EUR,127,India,True,2026-09-15
+38,SKU-00038,Coat Model 01,Clothing,Everline,39.34,EUR,142,China,True,2026-02-15
+39,SKU-00039,Gym Bag Model 01,Sports,Brightway,202.97,EUR,50,Germany,True,2026-02-25
+40,SKU-00040,Kettle Model 01,Kitchen,Everline,212.93,EUR,208,China,False,2026-04-28
+41,SKU-00041,Speaker Model 01,Electronics,Northstar,604.56,EUR,84,China,True,2026-07-09
+42,SKU-00042,Desk Model 01,Home,Oakwell,232.0,EUR,146,China,False,2026-03-07
+43,SKU-00043,Hat Model 01,Clothing,Northstar,77.69,EUR,296,Italy,True,2026-12-11
+44,SKU-00044,Skipping Rope Model 01,Sports,Brightway,19.01,EUR,244,Italy,True,2026-01-17
+45,SKU-00045,Bowl Model 01,Kitchen,Everline,24.63,EUR,35,Italy,True,2026-11-28
+46,SKU-00046,Charger Model 01,Electronics,Northstar,356.63,EUR,482,Italy,True,2026-10-20
+47,SKU-00047,Cabinet Model 01,Home,Northstar,14.74,EUR,214,Italy,True,2026-05-07
+48,SKU-00048,Scarf Model 01,Clothing,Novara,169.08,EUR,122,France,False,2026-03-22
+49,SKU-00049,Exercise Mat Model 01,Sports,Oakwell,163.15,EUR,161,Germany,True,2026-08-20
+50,SKU-00050,Cutting Board Model 01,Kitchen,Northstar,249.62,EUR,37,Italy,True,2026-09-09
+51,SKU-00051,Laptop Model 02,Electronics,Novara,203.02,EUR,451,Germany,True,2026-06-10
+52,SKU-00052,Chair Model 02,Home,Brightway,43.65,EUR,360,France,True,2026-11-27
+53,SKU-00053,T-shirt Model 02,Clothing,Northstar,140.88,EUR,480,India,True,2026-02-04
+54,SKU-00054,Yoga Mat Model 02,Sports,Everline,186.89,EUR,139,France,True,2026-12-11
+55,SKU-00055,Pan Model 02,Kitchen,Novara,54.88,EUR,258,China,True,2026-01-03
+56,SKU-00056,Monitor Model 02,Electronics,Novara,953.26,EUR,22,Germany,True,2026-03-21
+57,SKU-00057,Table Model 02,Home,Everline,245.05,EUR,379,China,False,2026-09-01
+58,SKU-00058,Jeans Model 02,Clothing,Everline,32.41,EUR,279,Germany,True,2026-10-18
+59,SKU-00059,Football Model 02,Sports,Everline,41.28,EUR,21,France,True,2026-01-12
+60,SKU-00060,Pot Model 02,Kitchen,Everline,56.47,EUR,341,Germany,True,2026-09-28
+61,SKU-00061,Keyboard Model 02,Electronics,Brightway,612.53,EUR,383,India,True,2026-03-26
+62,SKU-00062,Lamp Model 02,Home,Oakwell,203.64,EUR,12,India,True,2026-07-26
+63,SKU-00063,Jacket Model 02,Clothing,Everline,169.13,EUR,136,India,True,2026-07-28
+64,SKU-00064,Tennis Racket Model 02,Sports,Oakwell,14.49,EUR,113,India,False,2026-06-10
+65,SKU-00065,Plate Model 02,Kitchen,Everline,206.03,EUR,114,Germany,True,2026-07-11
+66,SKU-00066,Mouse Model 02,Electronics,Northstar,421.51,EUR,495,France,True,2026-11-17
+67,SKU-00067,Shelf Model 02,Home,Brightway,102.92,EUR,169,Germany,True,2026-05-06
+68,SKU-00068,Sweater Model 02,Clothing,Novara,147.24,EUR,19,Germany,False,2026-06-24
+69,SKU-00069,Water Bottle Model 02,Sports,Oakwell,197.67,EUR,310,Italy,True,2026-07-19
+70,SKU-00070,Cup Model 02,Kitchen,Northstar,51.57,EUR,362,China,True,2026-09-26
+71,SKU-00071,Headphones Model 02,Electronics,Everline,809.99,EUR,186,China,True,2026-11-11
+72,SKU-00072,Mirror Model 02,Home,Northstar,157.67,EUR,368,France,True,2026-11-14
+73,SKU-00073,Socks Model 02,Clothing,Novara,84.91,EUR,283,India,True,2026-07-22
+74,SKU-00074,Backpack Model 02,Sports,Everline,235.39,EUR,315,Italy,True,2026-07-18
+75,SKU-00075,Knife Set Model 02,Kitchen,Novara,209.26,EUR,146,India,False,2026-10-20
+76,SKU-00076,Tablet Model 02,Electronics,Oakwell,983.78,EUR,226,China,True,2026-09-16
+77,SKU-00077,Clock Model 02,Home,Everline,199.47,EUR,337,Germany,True,2026-09-22
+78,SKU-00078,Shirt Model 02,Clothing,Novara,160.07,EUR,47,India,True,2026-04-26
+79,SKU-00079,Running Shoes Model 02,Sports,Northstar,53.79,EUR,23,India,False,2026-10-28
+80,SKU-00080,Blender Model 02,Kitchen,Oakwell,193.28,EUR,212,Italy,True,2026-12-23
+81,SKU-00081,Router Model 02,Electronics,Oakwell,579.05,EUR,124,India,True,2026-02-25
+82,SKU-00082,Curtain Model 02,Home,Everline,109.16,EUR,411,Italy,False,2026-01-18
+83,SKU-00083,Shorts Model 02,Clothing,Northstar,66.05,EUR,233,India,False,2026-11-17
+84,SKU-00084,Resistance Band Model 02,Sports,Brightway,247.03,EUR,162,China,False,2026-09-15
+85,SKU-00085,Toaster Model 02,Kitchen,Oakwell,224.82,EUR,230,France,True,2026-11-09
+86,SKU-00086,Webcam Model 02,Electronics,Brightway,1149.89,EUR,248,India,True,2026-08-03
+87,SKU-00087,Rug Model 02,Home,Everline,179.82,EUR,139,France,True,2026-09-03
+88,SKU-00088,Coat Model 02,Clothing,Everline,38.9,EUR,196,India,True,2026-02-14
+89,SKU-00089,Gym Bag Model 02,Sports,Brightway,104.86,EUR,238,China,True,2026-04-27
+90,SKU-00090,Kettle Model 02,Kitchen,Brightway,107.94,EUR,484,Germany,False,2026-08-01
+91,SKU-00091,Speaker Model 02,Electronics,Novara,1414.4,EUR,385,China,False,2026-09-24
+92,SKU-00092,Desk Model 02,Home,Brightway,184.99,EUR,459,India,False,2026-04-09
+93,SKU-00093,Hat Model 02,Clothing,Northstar,111.78,EUR,199,France,False,2026-12-06
+94,SKU-00094,Skipping Rope Model 02,Sports,Everline,210.92,EUR,318,Italy,True,2026-07-19
+95,SKU-00095,Bowl Model 02,Kitchen,Northstar,143.28,EUR,42,China,True,2026-08-06
+96,SKU-00096,Charger Model 02,Electronics,Oakwell,80.18,EUR,167,India,False,2026-06-11
+97,SKU-00097,Cabinet Model 02,Home,Oakwell,191.5,EUR,142,China,True,2026-02-16
+98,SKU-00098,Scarf Model 02,Clothing,Brightway,9.75,EUR,26,France,True,2026-11-03
+99,SKU-00099,Exercise Mat Model 02,Sports,Northstar,196.4,EUR,386,Germany,True,2026-04-27
+100,SKU-00100,Cutting Board Model 02,Kitchen,Everline,9.99,EUR,122,India,False,2026-11-04
+101,SKU-00101,Laptop Model 03,Electronics,Everline,848.13,EUR,238,France,True,2026-03-20
+102,SKU-00102,Chair Model 03,Home,Northstar,153.78,EUR,398,India,True,2026-02-19
+103,SKU-00103,T-shirt Model 03,Clothing,Novara,11.29,EUR,294,China,False,2026-12-07
+104,SKU-00104,Yoga Mat Model 03,Sports,Everline,23.62,EUR,52,France,True,2026-10-26
+105,SKU-00105,Pan Model 03,Kitchen,Brightway,15.06,EUR,219,France,True,2026-09-21
+106,SKU-00106,Monitor Model 03,Electronics,Oakwell,515.14,EUR,421,China,True,2026-07-12
+107,SKU-00107,Table Model 03,Home,Oakwell,160.72,EUR,362,India,False,2026-03-24
+108,SKU-00108,Jeans Model 03,Clothing,Novara,132.83,EUR,315,Italy,False,2026-08-14
+109,SKU-00109,Football Model 03,Sports,Brightway,207.3,EUR,137,France,True,2026-02-09
+110,SKU-00110,Pot Model 03,Kitchen,Everline,221.0,EUR,384,China,False,2026-06-01
+111,SKU-00111,Keyboard Model 03,Electronics,Novara,743.99,EUR,93,China,True,2026-06-26
+112,SKU-00112,Lamp Model 03,Home,Novara,68.3,EUR,450,Italy,True,2026-09-01
+113,SKU-00113,Jacket Model 03,Clothing,Everline,131.57,EUR,43,India,False,2026-08-18
+114,SKU-00114,Tennis Racket Model 03,Sports,Oakwell,190.75,EUR,330,China,False,2026-01-03
+115,SKU-00115,Plate Model 03,Kitchen,Oakwell,77.09,EUR,354,India,True,2026-11-19
+116,SKU-00116,Mouse Model 03,Electronics,Brightway,556.69,EUR,271,France,False,2026-12-18
+117,SKU-00117,Shelf Model 03,Home,Oakwell,86.04,EUR,138,France,True,2026-04-04
+118,SKU-00118,Sweater Model 03,Clothing,Novara,181.71,EUR,61,Italy,True,2026-04-07
+119,SKU-00119,Water Bottle Model 03,Sports,Novara,185.96,EUR,370,Italy,True,2026-02-27
+120,SKU-00120,Cup Model 03,Kitchen,Everline,52.56,EUR,184,India,True,2026-01-23
+121,SKU-00121,Headphones Model 03,Electronics,Novara,803.53,EUR,23,Germany,True,2026-12-05
+122,SKU-00122,Mirror Model 03,Home,Oakwell,161.28,EUR,52,Germany,True,2026-08-16
+123,SKU-00123,Socks Model 03,Clothing,Everline,112.91,EUR,494,Germany,True,2026-08-04
+124,SKU-00124,Backpack Model 03,Sports,Oakwell,206.42,EUR,251,Germany,True,2026-03-05
+125,SKU-00125,Knife Set Model 03,Kitchen,Novara,203.73,EUR,43,India,True,2026-09-25
+126,SKU-00126,Tablet Model 03,Electronics,Brightway,627.18,EUR,404,Italy,True,2026-09-13
+127,SKU-00127,Clock Model 03,Home,Oakwell,115.38,EUR,152,Italy,False,2026-05-19
+128,SKU-00128,Shirt Model 03,Clothing,Brightway,157.15,EUR,491,Germany,True,2026-11-07
+129,SKU-00129,Running Shoes Model 03,Sports,Northstar,69.84,EUR,80,India,True,2026-09-03
+130,SKU-00130,Blender Model 03,Kitchen,Oakwell,43.35,EUR,230,Italy,False,2026-05-02
+131,SKU-00131,Router Model 03,Electronics,Novara,351.06,EUR,359,China,True,2026-11-08
+132,SKU-00132,Curtain Model 03,Home,Brightway,231.36,EUR,338,India,False,2026-02-18
+133,SKU-00133,Shorts Model 03,Clothing,Everline,60.08,EUR,465,France,True,2026-02-02
+134,SKU-00134,Resistance Band Model 03,Sports,Novara,45.65,EUR,304,Italy,True,2026-08-04
+135,SKU-00135,Toaster Model 03,Kitchen,Novara,119.83,EUR,358,China,True,2026-09-18
+136,SKU-00136,Webcam Model 03,Electronics,Northstar,743.22,EUR,306,Germany,False,2026-12-11
+137,SKU-00137,Rug Model 03,Home,Northstar,152.91,EUR,46,India,True,2026-11-27
+138,SKU-00138,Coat Model 03,Clothing,Northstar,71.03,EUR,390,India,False,2026-09-21
+139,SKU-00139,Gym Bag Model 03,Sports,Novara,113.35,EUR,92,Italy,False,2026-11-27
+140,SKU-00140,Kettle Model 03,Kitchen,Northstar,125.47,EUR,240,France,False,2026-06-11
+141,SKU-00141,Speaker Model 03,Electronics,Everline,1006.85,EUR,168,China,False,2026-05-22
+142,SKU-00142,Desk Model 03,Home,Brightway,236.57,EUR,18,China,True,2026-06-09
+143,SKU-00143,Hat Model 03,Clothing,Oakwell,84.2,EUR,442,Italy,True,2026-11-28
+144,SKU-00144,Skipping Rope Model 03,Sports,Oakwell,137.94,EUR,27,India,True,2026-10-25
+145,SKU-00145,Bowl Model 03,Kitchen,Oakwell,127.13,EUR,389,Germany,True,2026-05-18
+146,SKU-00146,Charger Model 03,Electronics,Novara,200.86,EUR,224,China,True,2026-01-21
+147,SKU-00147,Cabinet Model 03,Home,Everline,154.17,EUR,363,India,True,2026-09-01
+148,SKU-00148,Scarf Model 03,Clothing,Northstar,140.3,EUR,115,Germany,False,2026-02-21
+149,SKU-00149,Exercise Mat Model 03,Sports,Oakwell,208.88,EUR,477,France,True,2026-07-27
+150,SKU-00150,Cutting Board Model 03,Kitchen,Oakwell,123.21,EUR,124,China,True,2026-07-07
+151,SKU-00151,Laptop Model 04,Electronics,Brightway,1383.19,EUR,382,India,True,2026-05-25
+152,SKU-00152,Chair Model 04,Home,Oakwell,198.55,EUR,174,Italy,True,2026-01-10
+153,SKU-00153,T-shirt Model 04,Clothing,Brightway,182.88,EUR,296,China,True,2026-08-18
+154,SKU-00154,Yoga Mat Model 04,Sports,Novara,123.66,EUR,282,Italy,False,2026-08-11
+155,SKU-00155,Pan Model 04,Kitchen,Everline,218.05,EUR,292,China,True,2026-07-02
+156,SKU-00156,Monitor Model 04,Electronics,Oakwell,480.67,EUR,361,China,False,2026-11-26
+157,SKU-00157,Table Model 04,Home,Everline,206.08,EUR,253,Germany,True,2026-09-19
+158,SKU-00158,Jeans Model 04,Clothing,Northstar,86.34,EUR,447,China,True,2026-09-15
+159,SKU-00159,Football Model 04,Sports,Everline,8.76,EUR,209,India,True,2026-08-26
+160,SKU-00160,Pot Model 04,Kitchen,Novara,242.45,EUR,319,China,True,2026-06-28
+161,SKU-00161,Keyboard Model 04,Electronics,Brightway,1013.16,EUR,194,France,False,2026-09-02
+162,SKU-00162,Lamp Model 04,Home,Everline,156.28,EUR,323,France,True,2026-12-03
+163,SKU-00163,Jacket Model 04,Clothing,Northstar,111.32,EUR,389,Germany,False,2026-03-23
+164,SKU-00164,Tennis Racket Model 04,Sports,Northstar,78.37,EUR,23,France,True,2026-05-12
+165,SKU-00165,Plate Model 04,Kitchen,Everline,96.84,EUR,125,Italy,False,2026-10-22
+166,SKU-00166,Mouse Model 04,Electronics,Everline,1189.82,EUR,89,Germany,False,2026-10-22
+167,SKU-00167,Shelf Model 04,Home,Brightway,64.0,EUR,73,India,False,2026-11-09
+168,SKU-00168,Sweater Model 04,Clothing,Northstar,117.59,EUR,460,China,True,2026-11-18
+169,SKU-00169,Water Bottle Model 04,Sports,Oakwell,43.7,EUR,483,France,True,2026-11-14
+170,SKU-00170,Cup Model 04,Kitchen,Oakwell,174.13,EUR,432,France,True,2026-07-28
+171,SKU-00171,Headphones Model 04,Electronics,Everline,727.4,EUR,195,Italy,True,2026-10-10
+172,SKU-00172,Mirror Model 04,Home,Novara,248.21,EUR,11,China,True,2026-01-19
+173,SKU-00173,Socks Model 04,Clothing,Northstar,216.94,EUR,466,Italy,False,2026-05-25
+174,SKU-00174,Backpack Model 04,Sports,Brightway,200.72,EUR,410,France,True,2026-11-07
+175,SKU-00175,Knife Set Model 04,Kitchen,Everline,157.12,EUR,321,Germany,True,2026-05-26
+176,SKU-00176,Tablet Model 04,Electronics,Brightway,664.03,EUR,186,India,True,2026-05-11
+177,SKU-00177,Clock Model 04,Home,Everline,188.13,EUR,102,India,True,2026-09-17
+178,SKU-00178,Shirt Model 04,Clothing,Everline,228.8,EUR,131,China,True,2026-12-28
+179,SKU-00179,Running Shoes Model 04,Sports,Northstar,87.99,EUR,239,Germany,True,2026-04-28
+180,SKU-00180,Blender Model 04,Kitchen,Oakwell,170.7,EUR,495,Italy,True,2026-02-26
+181,SKU-00181,Router Model 04,Electronics,Novara,594.89,EUR,274,Germany,False,2026-06-22
+182,SKU-00182,Curtain Model 04,Home,Novara,188.51,EUR,299,China,True,2026-02-22
+183,SKU-00183,Shorts Model 04,Clothing,Northstar,62.29,EUR,317,Italy,True,2026-10-08
+184,SKU-00184,Resistance Band Model 04,Sports,Oakwell,163.67,EUR,465,France,False,2026-02-05
+185,SKU-00185,Toaster Model 04,Kitchen,Northstar,16.11,EUR,155,China,True,2026-02-08
+186,SKU-00186,Webcam Model 04,Electronics,Everline,1331.45,EUR,198,China,True,2026-11-24
+187,SKU-00187,Rug Model 04,Home,Brightway,175.64,EUR,214,Italy,True,2026-07-21
+188,SKU-00188,Coat Model 04,Clothing,Oakwell,29.26,EUR,315,China,True,2026-01-23
+189,SKU-00189,Gym Bag Model 04,Sports,Oakwell,95.78,EUR,227,India,True,2026-02-22
+190,SKU-00190,Kettle Model 04,Kitchen,Novara,95.0,EUR,31,China,True,2026-04-04
+191,SKU-00191,Speaker Model 04,Electronics,Oakwell,1423.77,EUR,46,India,True,2026-01-26
+192,SKU-00192,Desk Model 04,Home,Everline,86.71,EUR,402,Italy,True,2026-02-27
+193,SKU-00193,Hat Model 04,Clothing,Everline,192.46,EUR,300,India,True,2026-06-25
+194,SKU-00194,Skipping Rope Model 04,Sports,Brightway,41.15,EUR,1,France,True,2026-03-18
+195,SKU-00195,Bowl Model 04,Kitchen,Everline,66.41,EUR,56,Germany,True,2026-01-12
+196,SKU-00196,Charger Model 04,Electronics,Everline,1186.03,EUR,301,France,True,2026-03-09
+197,SKU-00197,Cabinet Model 04,Home,Oakwell,17.84,EUR,269,Germany,True,2026-08-15
+198,SKU-00198,Scarf Model 04,Clothing,Brightway,195.61,EUR,303,Germany,False,2026-09-08
+199,SKU-00199,Exercise Mat Model 04,Sports,Northstar,236.63,EUR,372,Italy,True,2026-08-21
+200,SKU-00200,Cutting Board Model 04,Kitchen,Northstar,241.19,EUR,245,China,False,2026-11-04
+201,SKU-00201,Laptop Model 05,Electronics,Oakwell,737.95,EUR,37,Germany,True,2026-10-05
+202,SKU-00202,Chair Model 05,Home,Novara,21.09,EUR,319,Italy,True,2026-07-20
+203,SKU-00203,T-shirt Model 05,Clothing,Oakwell,134.99,EUR,258,Italy,False,2026-02-26
+204,SKU-00204,Yoga Mat Model 05,Sports,Brightway,176.94,EUR,369,India,False,2026-08-08
+205,SKU-00205,Pan Model 05,Kitchen,Oakwell,106.38,EUR,204,China,True,2026-06-14
+206,SKU-00206,Monitor Model 05,Electronics,Novara,472.22,EUR,191,India,False,2026-02-03
+207,SKU-00207,Table Model 05,Home,Northstar,208.78,EUR,221,Germany,True,2026-03-18
+208,SKU-00208,Jeans Model 05,Clothing,Brightway,19.7,EUR,287,France,True,2026-07-12
+209,SKU-00209,Football Model 05,Sports,Oakwell,219.03,EUR,444,Germany,True,2026-10-10
+210,SKU-00210,Pot Model 05,Kitchen,Brightway,91.15,EUR,259,India,True,2026-11-16
+211,SKU-00211,Keyboard Model 05,Electronics,Northstar,340.25,EUR,179,Italy,True,2026-02-25
+212,SKU-00212,Lamp Model 05,Home,Everline,73.25,EUR,413,China,True,2026-10-22
+213,SKU-00213,Jacket Model 05,Clothing,Novara,208.22,EUR,14,India,True,2026-12-25
+214,SKU-00214,Tennis Racket Model 05,Sports,Novara,80.7,EUR,179,Germany,True,2026-03-19
+215,SKU-00215,Plate Model 05,Kitchen,Northstar,166.05,EUR,72,Germany,True,2026-12-17
+216,SKU-00216,Mouse Model 05,Electronics,Oakwell,326.62,EUR,232,France,True,2026-06-10
+217,SKU-00217,Shelf Model 05,Home,Brightway,181.79,EUR,305,Germany,True,2026-03-06
+218,SKU-00218,Sweater Model 05,Clothing,Northstar,189.84,EUR,345,Germany,True,2026-08-22
+219,SKU-00219,Water Bottle Model 05,Sports,Brightway,108.88,EUR,226,China,True,2026-04-25
+220,SKU-00220,Cup Model 05,Kitchen,Novara,130.52,EUR,220,Germany,True,2026-11-22
+221,SKU-00221,Headphones Model 05,Electronics,Brightway,891.74,EUR,341,France,True,2026-04-13
+222,SKU-00222,Mirror Model 05,Home,Northstar,246.19,EUR,3,India,True,2026-04-25
+223,SKU-00223,Socks Model 05,Clothing,Novara,38.62,EUR,148,France,True,2026-01-16
+224,SKU-00224,Backpack Model 05,Sports,Everline,188.02,EUR,66,China,True,2026-09-18
+225,SKU-00225,Knife Set Model 05,Kitchen,Novara,209.17,EUR,36,China,True,2026-07-01
+226,SKU-00226,Tablet Model 05,Electronics,Northstar,692.33,EUR,441,France,False,2026-10-13
+227,SKU-00227,Clock Model 05,Home,Oakwell,178.83,EUR,148,Germany,False,2026-01-11
+228,SKU-00228,Shirt Model 05,Clothing,Brightway,47.11,EUR,235,France,True,2026-07-28
+229,SKU-00229,Running Shoes Model 05,Sports,Oakwell,30.94,EUR,301,China,True,2026-07-28
+230,SKU-00230,Blender Model 05,Kitchen,Novara,81.02,EUR,113,France,True,2026-02-17
+231,SKU-00231,Router Model 05,Electronics,Brightway,951.67,EUR,261,India,True,2026-06-24
+232,SKU-00232,Curtain Model 05,Home,Everline,239.76,EUR,120,Germany,True,2026-05-07
+233,SKU-00233,Shorts Model 05,Clothing,Everline,47.51,EUR,389,Germany,True,2026-11-16
+234,SKU-00234,Resistance Band Model 05,Sports,Brightway,118.67,EUR,389,Italy,False,2026-11-19
+235,SKU-00235,Toaster Model 05,Kitchen,Brightway,162.53,EUR,165,France,True,2026-08-03
+236,SKU-00236,Webcam Model 05,Electronics,Novara,706.04,EUR,407,France,True,2026-06-17
+237,SKU-00237,Rug Model 05,Home,Oakwell,23.18,EUR,231,Germany,True,2026-06-27
+238,SKU-00238,Coat Model 05,Clothing,Northstar,75.33,EUR,314,Italy,False,2026-08-19
+239,SKU-00239,Gym Bag Model 05,Sports,Northstar,140.81,EUR,230,Italy,True,2026-06-20
+240,SKU-00240,Kettle Model 05,Kitchen,Everline,121.53,EUR,490,Germany,False,2026-02-26
+241,SKU-00241,Speaker Model 05,Electronics,Novara,1349.19,EUR,365,Germany,True,2026-01-08
+242,SKU-00242,Desk Model 05,Home,Oakwell,178.37,EUR,268,Italy,True,2026-06-12
+243,SKU-00243,Hat Model 05,Clothing,Oakwell,229.89,EUR,209,France,True,2026-11-21
+244,SKU-00244,Skipping Rope Model 05,Sports,Novara,86.99,EUR,48,Italy,False,2026-05-09
+245,SKU-00245,Bowl Model 05,Kitchen,Brightway,182.31,EUR,447,India,True,2026-02-19
+246,SKU-00246,Charger Model 05,Electronics,Novara,997.1,EUR,158,China,True,2026-10-23
+247,SKU-00247,Cabinet Model 05,Home,Novara,234.81,EUR,286,China,True,2026-03-22
+248,SKU-00248,Scarf Model 05,Clothing,Brightway,177.19,EUR,47,China,True,2026-01-12
+249,SKU-00249,Exercise Mat Model 05,Sports,Everline,80.67,EUR,174,China,True,2026-04-05
+250,SKU-00250,Cutting Board Model 05,Kitchen,Novara,42.96,EUR,432,Germany,True,2026-11-11
+251,SKU-00251,Laptop Model 06,Electronics,Brightway,1315.21,EUR,67,Italy,False,2026-03-06
+252,SKU-00252,Chair Model 06,Home,Brightway,49.31,EUR,414,India,False,2026-01-14
+253,SKU-00253,T-shirt Model 06,Clothing,Everline,94.25,EUR,496,China,True,2026-12-26
+254,SKU-00254,Yoga Mat Model 06,Sports,Brightway,114.99,EUR,122,France,False,2026-04-12
+255,SKU-00255,Pan Model 06,Kitchen,Brightway,171.19,EUR,225,China,True,2026-07-17
+256,SKU-00256,Monitor Model 06,Electronics,Everline,793.55,EUR,418,India,True,2026-05-02
+257,SKU-00257,Table Model 06,Home,Novara,162.09,EUR,283,Germany,True,2026-05-03
+258,SKU-00258,Jeans Model 06,Clothing,Novara,191.96,EUR,230,Italy,True,2026-07-03
+259,SKU-00259,Football Model 06,Sports,Everline,236.87,EUR,418,China,True,2026-01-14
+260,SKU-00260,Pot Model 06,Kitchen,Brightway,18.05,EUR,191,India,False,2026-02-12
+261,SKU-00261,Keyboard Model 06,Electronics,Novara,340.69,EUR,476,Germany,True,2026-03-05
+262,SKU-00262,Lamp Model 06,Home,Oakwell,14.38,EUR,356,India,False,2026-08-20
+263,SKU-00263,Jacket Model 06,Clothing,Northstar,6.29,EUR,9,France,True,2026-03-18
+264,SKU-00264,Tennis Racket Model 06,Sports,Brightway,235.36,EUR,270,China,True,2026-05-08
+265,SKU-00265,Plate Model 06,Kitchen,Northstar,78.78,EUR,122,China,False,2026-02-04
+266,SKU-00266,Mouse Model 06,Electronics,Oakwell,1255.85,EUR,305,Italy,True,2026-11-17
+267,SKU-00267,Shelf Model 06,Home,Everline,145.89,EUR,149,China,True,2026-10-12
+268,SKU-00268,Sweater Model 06,Clothing,Oakwell,63.94,EUR,95,Germany,True,2026-02-17
+269,SKU-00269,Water Bottle Model 06,Sports,Brightway,138.3,EUR,283,Germany,False,2026-08-02
+270,SKU-00270,Cup Model 06,Kitchen,Novara,160.74,EUR,129,Germany,True,2026-02-12
+271,SKU-00271,Headphones Model 06,Electronics,Northstar,365.48,EUR,395,Italy,True,2026-03-02
+272,SKU-00272,Mirror Model 06,Home,Novara,91.31,EUR,416,India,False,2026-12-16
+273,SKU-00273,Socks Model 06,Clothing,Everline,159.78,EUR,32,China,True,2026-05-07
+274,SKU-00274,Backpack Model 06,Sports,Everline,15.73,EUR,453,Germany,True,2026-05-17
+275,SKU-00275,Knife Set Model 06,Kitchen,Brightway,102.56,EUR,242,France,True,2026-11-07
+276,SKU-00276,Tablet Model 06,Electronics,Northstar,432.74,EUR,443,France,True,2026-02-26
+277,SKU-00277,Clock Model 06,Home,Oakwell,95.16,EUR,380,China,False,2026-06-06
+278,SKU-00278,Shirt Model 06,Clothing,Oakwell,126.57,EUR,188,Italy,True,2026-02-24
+279,SKU-00279,Running Shoes Model 06,Sports,Oakwell,109.0,EUR,308,India,True,2026-06-04
+280,SKU-00280,Blender Model 06,Kitchen,Novara,24.62,EUR,156,China,False,2026-03-23
+281,SKU-00281,Router Model 06,Electronics,Oakwell,668.64,EUR,21,France,False,2026-05-21
+282,SKU-00282,Curtain Model 06,Home,Northstar,245.11,EUR,38,China,True,2026-09-26
+283,SKU-00283,Shorts Model 06,Clothing,Everline,188.73,EUR,487,Germany,True,2026-10-22
+284,SKU-00284,Resistance Band Model 06,Sports,Northstar,196.42,EUR,64,Germany,True,2026-11-12
+285,SKU-00285,Toaster Model 06,Kitchen,Brightway,93.73,EUR,16,Italy,True,2026-11-15
+286,SKU-00286,Webcam Model 06,Electronics,Novara,1423.49,EUR,227,Germany,True,2026-09-12
+287,SKU-00287,Rug Model 06,Home,Novara,102.52,EUR,127,Germany,True,2026-12-06
+288,SKU-00288,Coat Model 06,Clothing,Oakwell,127.27,EUR,467,Italy,True,2026-05-25
+289,SKU-00289,Gym Bag Model 06,Sports,Oakwell,68.77,EUR,109,Italy,True,2026-12-16
+290,SKU-00290,Kettle Model 06,Kitchen,Everline,54.04,EUR,436,Germany,False,2026-03-23
+291,SKU-00291,Speaker Model 06,Electronics,Northstar,670.44,EUR,414,France,True,2026-12-03
+292,SKU-00292,Desk Model 06,Home,Novara,139.75,EUR,456,France,True,2026-12-23
+293,SKU-00293,Hat Model 06,Clothing,Everline,232.19,EUR,406,France,True,2026-02-07
+294,SKU-00294,Skipping Rope Model 06,Sports,Everline,199.06,EUR,404,China,True,2026-06-18
+295,SKU-00295,Bowl Model 06,Kitchen,Oakwell,145.21,EUR,411,Italy,True,2026-10-03
+296,SKU-00296,Charger Model 06,Electronics,Oakwell,103.29,EUR,367,China,False,2026-07-27
+297,SKU-00297,Cabinet Model 06,Home,Everline,145.85,EUR,497,France,True,2026-08-15
+298,SKU-00298,Scarf Model 06,Clothing,Novara,171.63,EUR,65,Italy,True,2026-03-14
+299,SKU-00299,Exercise Mat Model 06,Sports,Northstar,128.2,EUR,425,Germany,True,2026-05-06
+300,SKU-00300,Cutting Board Model 06,Kitchen,Everline,44.68,EUR,177,Italy,True,2026-02-09
+301,SKU-00301,Laptop Model 07,Electronics,Brightway,298.47,EUR,140,India,True,2026-10-18
+302,SKU-00302,Chair Model 07,Home,Everline,27.89,EUR,303,Italy,True,2026-03-22
+303,SKU-00303,T-shirt Model 07,Clothing,Brightway,158.0,EUR,172,Italy,True,2026-01-03
+304,SKU-00304,Yoga Mat Model 07,Sports,Brightway,16.14,EUR,135,India,False,2026-10-21
+305,SKU-00305,Pan Model 07,Kitchen,Brightway,12.42,EUR,148,France,False,2026-04-26
+306,SKU-00306,Monitor Model 07,Electronics,Oakwell,1211.99,EUR,152,China,True,2026-12-02
+307,SKU-00307,Table Model 07,Home,Oakwell,43.73,EUR,247,China,True,2026-06-20
+308,SKU-00308,Jeans Model 07,Clothing,Novara,40.2,EUR,375,France,False,2026-03-25
+309,SKU-00309,Football Model 07,Sports,Brightway,95.78,EUR,54,France,True,2026-08-04
+310,SKU-00310,Pot Model 07,Kitchen,Everline,70.53,EUR,72,Germany,True,2026-05-13
+311,SKU-00311,Keyboard Model 07,Electronics,Oakwell,1296.92,EUR,127,India,True,2026-10-24
+312,SKU-00312,Lamp Model 07,Home,Everline,81.62,EUR,255,Italy,False,2026-08-10
+313,SKU-00313,Jacket Model 07,Clothing,Northstar,126.86,EUR,483,China,False,2026-04-07
+314,SKU-00314,Tennis Racket Model 07,Sports,Northstar,147.92,EUR,25,France,False,2026-10-27
+315,SKU-00315,Plate Model 07,Kitchen,Oakwell,165.29,EUR,146,Italy,True,2026-02-14
+316,SKU-00316,Mouse Model 07,Electronics,Novara,205.23,EUR,372,France,False,2026-06-02
+317,SKU-00317,Shelf Model 07,Home,Brightway,103.14,EUR,287,India,True,2026-09-10
+318,SKU-00318,Sweater Model 07,Clothing,Brightway,23.02,EUR,230,Italy,True,2026-10-22
+319,SKU-00319,Water Bottle Model 07,Sports,Everline,154.71,EUR,499,Germany,False,2026-06-26
+320,SKU-00320,Cup Model 07,Kitchen,Brightway,246.76,EUR,480,France,True,2026-04-20
+321,SKU-00321,Headphones Model 07,Electronics,Brightway,766.14,EUR,20,Germany,True,2026-03-23
+322,SKU-00322,Mirror Model 07,Home,Oakwell,86.59,EUR,265,China,True,2026-10-17
+323,SKU-00323,Socks Model 07,Clothing,Brightway,39.25,EUR,163,India,False,2026-10-24
+324,SKU-00324,Backpack Model 07,Sports,Brightway,211.44,EUR,172,Italy,False,2026-12-19
+325,SKU-00325,Knife Set Model 07,Kitchen,Northstar,78.45,EUR,188,France,True,2026-07-19
+326,SKU-00326,Tablet Model 07,Electronics,Northstar,464.98,EUR,305,China,True,2026-11-26
+327,SKU-00327,Clock Model 07,Home,Brightway,243.15,EUR,295,India,True,2026-10-16
+328,SKU-00328,Shirt Model 07,Clothing,Brightway,46.78,EUR,396,China,True,2026-11-08
+329,SKU-00329,Running Shoes Model 07,Sports,Northstar,12.73,EUR,97,Germany,False,2026-06-14
+330,SKU-00330,Blender Model 07,Kitchen,Everline,42.1,EUR,210,Italy,False,2026-12-24
+331,SKU-00331,Router Model 07,Electronics,Everline,98.11,EUR,265,India,True,2026-11-16
+332,SKU-00332,Curtain Model 07,Home,Novara,133.74,EUR,489,India,False,2026-09-11
+333,SKU-00333,Shorts Model 07,Clothing,Novara,138.84,EUR,312,China,True,2026-04-09
+334,SKU-00334,Resistance Band Model 07,Sports,Everline,141.73,EUR,482,France,True,2026-12-07
+335,SKU-00335,Toaster Model 07,Kitchen,Oakwell,174.11,EUR,162,China,True,2026-09-26
+336,SKU-00336,Webcam Model 07,Electronics,Novara,1083.89,EUR,62,Italy,False,2026-07-27
+337,SKU-00337,Rug Model 07,Home,Everline,89.56,EUR,148,Germany,True,2026-12-03
+338,SKU-00338,Coat Model 07,Clothing,Oakwell,89.86,EUR,335,France,False,2026-04-07
+339,SKU-00339,Gym Bag Model 07,Sports,Novara,207.85,EUR,477,Italy,True,2026-03-04
+340,SKU-00340,Kettle Model 07,Kitchen,Brightway,155.84,EUR,122,India,True,2026-11-17
+341,SKU-00341,Speaker Model 07,Electronics,Everline,342.38,EUR,26,Germany,False,2026-06-23
+342,SKU-00342,Desk Model 07,Home,Everline,120.74,EUR,2,Italy,True,2026-07-21
+343,SKU-00343,Hat Model 07,Clothing,Oakwell,234.08,EUR,244,India,True,2026-06-10
+344,SKU-00344,Skipping Rope Model 07,Sports,Northstar,163.24,EUR,333,Italy,True,2026-09-24
+345,SKU-00345,Bowl Model 07,Kitchen,Northstar,182.16,EUR,467,India,False,2026-03-02
+346,SKU-00346,Charger Model 07,Electronics,Oakwell,1495.77,EUR,403,China,True,2026-12-28
+347,SKU-00347,Cabinet Model 07,Home,Northstar,231.88,EUR,4,France,True,2026-06-10
+348,SKU-00348,Scarf Model 07,Clothing,Brightway,116.32,EUR,268,China,True,2026-09-15
+349,SKU-00349,Exercise Mat Model 07,Sports,Northstar,71.85,EUR,169,India,False,2026-11-09
+350,SKU-00350,Cutting Board Model 07,Kitchen,Northstar,181.06,EUR,377,France,True,2026-10-22
+351,SKU-00351,Laptop Model 08,Electronics,Everline,1137.14,EUR,312,China,False,2026-09-11
+352,SKU-00352,Chair Model 08,Home,Northstar,26.25,EUR,94,India,False,2026-06-08
+353,SKU-00353,T-shirt Model 08,Clothing,Oakwell,6.67,EUR,120,China,True,2026-06-10
+354,SKU-00354,Yoga Mat Model 08,Sports,Brightway,147.7,EUR,5,France,True,2026-12-08
+355,SKU-00355,Pan Model 08,Kitchen,Northstar,20.22,EUR,238,France,True,2026-07-22
+356,SKU-00356,Monitor Model 08,Electronics,Novara,756.27,EUR,353,Germany,True,2026-06-20
+357,SKU-00357,Table Model 08,Home,Everline,59.11,EUR,244,India,False,2026-12-20
+358,SKU-00358,Jeans Model 08,Clothing,Brightway,96.54,EUR,467,China,True,2026-04-22
+359,SKU-00359,Football Model 08,Sports,Northstar,189.91,EUR,269,China,True,2026-02-19
+360,SKU-00360,Pot Model 08,Kitchen,Brightway,32.49,EUR,462,Italy,True,2026-10-18
+361,SKU-00361,Keyboard Model 08,Electronics,Novara,229.03,EUR,437,Italy,False,2026-02-22
+362,SKU-00362,Lamp Model 08,Home,Brightway,55.32,EUR,250,Germany,False,2026-01-15
+363,SKU-00363,Jacket Model 08,Clothing,Oakwell,37.33,EUR,233,Italy,True,2026-09-15
+364,SKU-00364,Tennis Racket Model 08,Sports,Novara,169.83,EUR,370,Germany,False,2026-05-27
+365,SKU-00365,Plate Model 08,Kitchen,Everline,5.74,EUR,296,Germany,True,2026-07-12
+366,SKU-00366,Mouse Model 08,Electronics,Brightway,1052.08,EUR,30,Germany,False,2026-01-10
+367,SKU-00367,Shelf Model 08,Home,Everline,105.17,EUR,392,China,True,2026-07-15
+368,SKU-00368,Sweater Model 08,Clothing,Oakwell,218.06,EUR,192,Germany,True,2026-11-28
+369,SKU-00369,Water Bottle Model 08,Sports,Everline,90.2,EUR,275,China,True,2026-12-08
+370,SKU-00370,Cup Model 08,Kitchen,Northstar,209.53,EUR,500,France,False,2026-11-24
+371,SKU-00371,Headphones Model 08,Electronics,Brightway,818.95,EUR,194,India,True,2026-08-12
+372,SKU-00372,Mirror Model 08,Home,Everline,43.0,EUR,479,Germany,True,2026-11-14
+373,SKU-00373,Socks Model 08,Clothing,Northstar,155.66,EUR,123,India,True,2026-02-20
+374,SKU-00374,Backpack Model 08,Sports,Brightway,13.23,EUR,344,Germany,True,2026-12-02
+375,SKU-00375,Knife Set Model 08,Kitchen,Everline,103.56,EUR,276,India,True,2026-03-17
+376,SKU-00376,Tablet Model 08,Electronics,Everline,1490.26,EUR,417,Italy,True,2026-10-20
+377,SKU-00377,Clock Model 08,Home,Novara,194.27,EUR,121,France,True,2026-11-17
+378,SKU-00378,Shirt Model 08,Clothing,Novara,59.16,EUR,140,Germany,True,2026-11-22
+379,SKU-00379,Running Shoes Model 08,Sports,Oakwell,109.66,EUR,24,France,False,2026-09-11
+380,SKU-00380,Blender Model 08,Kitchen,Oakwell,175.6,EUR,76,France,False,2026-03-25
+381,SKU-00381,Router Model 08,Electronics,Everline,809.2,EUR,434,India,True,2026-12-05
+382,SKU-00382,Curtain Model 08,Home,Northstar,202.42,EUR,287,China,False,2026-09-17
+383,SKU-00383,Shorts Model 08,Clothing,Everline,37.85,EUR,130,India,True,2026-11-03
+384,SKU-00384,Resistance Band Model 08,Sports,Novara,230.95,EUR,47,Italy,True,2026-01-09
+385,SKU-00385,Toaster Model 08,Kitchen,Brightway,97.41,EUR,308,Germany,True,2026-04-26
+386,SKU-00386,Webcam Model 08,Electronics,Brightway,1143.74,EUR,111,China,True,2026-06-10
+387,SKU-00387,Rug Model 08,Home,Northstar,239.47,EUR,108,India,True,2026-12-25
+388,SKU-00388,Coat Model 08,Clothing,Everline,122.34,EUR,356,Italy,True,2026-07-08
+389,SKU-00389,Gym Bag Model 08,Sports,Novara,140.26,EUR,194,China,True,2026-05-09
+390,SKU-00390,Kettle Model 08,Kitchen,Oakwell,93.11,EUR,238,Germany,False,2026-06-07
+391,SKU-00391,Speaker Model 08,Electronics,Oakwell,559.2,EUR,23,Italy,True,2026-12-05
+392,SKU-00392,Desk Model 08,Home,Brightway,8.97,EUR,478,Italy,False,2026-05-05
+393,SKU-00393,Hat Model 08,Clothing,Everline,53.07,EUR,194,Italy,True,2026-08-18
+394,SKU-00394,Skipping Rope Model 08,Sports,Novara,165.38,EUR,131,China,False,2026-08-06
+395,SKU-00395,Bowl Model 08,Kitchen,Novara,184.53,EUR,86,India,False,2026-03-18
+396,SKU-00396,Charger Model 08,Electronics,Northstar,1485.53,EUR,268,Germany,True,2026-11-02
+397,SKU-00397,Cabinet Model 08,Home,Oakwell,192.26,EUR,70,India,True,2026-12-05
+398,SKU-00398,Scarf Model 08,Clothing,Brightway,7.24,EUR,233,France,True,2026-10-21
+399,SKU-00399,Exercise Mat Model 08,Sports,Brightway,168.35,EUR,467,China,False,2026-01-01
+400,SKU-00400,Cutting Board Model 08,Kitchen,Oakwell,135.39,EUR,6,Germany,True,2026-09-10
+401,SKU-00401,Laptop Model 09,Electronics,Oakwell,30.63,EUR,412,India,True,2026-02-17
+402,SKU-00402,Chair Model 09,Home,Everline,41.48,EUR,317,Italy,True,2026-06-09
+403,SKU-00403,T-shirt Model 09,Clothing,Northstar,199.76,EUR,191,China,False,2026-10-08
+404,SKU-00404,Yoga Mat Model 09,Sports,Everline,247.61,EUR,153,Germany,True,2026-02-13
+405,SKU-00405,Pan Model 09,Kitchen,Brightway,97.92,EUR,243,Germany,True,2026-12-06
+406,SKU-00406,Monitor Model 09,Electronics,Oakwell,128.62,EUR,330,France,True,2026-09-02
+407,SKU-00407,Table Model 09,Home,Brightway,61.29,EUR,243,France,True,2026-02-22
+408,SKU-00408,Jeans Model 09,Clothing,Brightway,231.77,EUR,288,Germany,True,2026-06-01
+409,SKU-00409,Football Model 09,Sports,Brightway,240.56,EUR,73,China,True,2026-05-06
+410,SKU-00410,Pot Model 09,Kitchen,Brightway,143.17,EUR,427,China,True,2026-07-25
+411,SKU-00411,Keyboard Model 09,Electronics,Northstar,1110.92,EUR,256,France,True,2026-02-14
+412,SKU-00412,Lamp Model 09,Home,Northstar,61.88,EUR,174,Italy,False,2026-06-01
+413,SKU-00413,Jacket Model 09,Clothing,Oakwell,160.36,EUR,251,India,True,2026-09-13
+414,SKU-00414,Tennis Racket Model 09,Sports,Brightway,110.8,EUR,338,China,True,2026-10-10
+415,SKU-00415,Plate Model 09,Kitchen,Northstar,200.52,EUR,42,France,True,2026-07-23
+416,SKU-00416,Mouse Model 09,Electronics,Everline,1176.92,EUR,378,China,True,2026-06-04
+417,SKU-00417,Shelf Model 09,Home,Novara,27.42,EUR,227,France,True,2026-02-05
+418,SKU-00418,Sweater Model 09,Clothing,Oakwell,26.39,EUR,229,Italy,False,2026-02-01
+419,SKU-00419,Water Bottle Model 09,Sports,Brightway,26.96,EUR,47,Italy,True,2026-07-01
+420,SKU-00420,Cup Model 09,Kitchen,Oakwell,76.5,EUR,398,Germany,True,2026-10-17
+421,SKU-00421,Headphones Model 09,Electronics,Oakwell,258.53,EUR,86,India,True,2026-05-09
+422,SKU-00422,Mirror Model 09,Home,Northstar,125.82,EUR,85,China,True,2026-07-10
+423,SKU-00423,Socks Model 09,Clothing,Northstar,123.64,EUR,184,France,True,2026-12-21
+424,SKU-00424,Backpack Model 09,Sports,Brightway,126.47,EUR,100,China,True,2026-03-10
+425,SKU-00425,Knife Set Model 09,Kitchen,Oakwell,6.66,EUR,170,Italy,False,2026-06-15
+426,SKU-00426,Tablet Model 09,Electronics,Brightway,505.43,EUR,69,France,True,2026-10-23
+427,SKU-00427,Clock Model 09,Home,Novara,54.21,EUR,90,China,True,2026-05-24
+428,SKU-00428,Shirt Model 09,Clothing,Oakwell,175.26,EUR,495,Italy,True,2026-06-13
+429,SKU-00429,Running Shoes Model 09,Sports,Oakwell,73.67,EUR,186,Germany,True,2026-10-18
+430,SKU-00430,Blender Model 09,Kitchen,Brightway,49.08,EUR,13,China,True,2026-08-26
+431,SKU-00431,Router Model 09,Electronics,Northstar,440.54,EUR,419,China,False,2026-03-21
+432,SKU-00432,Curtain Model 09,Home,Novara,79.19,EUR,337,India,False,2026-07-03
+433,SKU-00433,Shorts Model 09,Clothing,Brightway,115.02,EUR,245,Italy,False,2026-09-17
+434,SKU-00434,Resistance Band Model 09,Sports,Oakwell,231.26,EUR,278,Germany,True,2026-12-26
+435,SKU-00435,Toaster Model 09,Kitchen,Northstar,136.54,EUR,55,India,True,2026-03-21
+436,SKU-00436,Webcam Model 09,Electronics,Brightway,920.95,EUR,330,China,True,2026-07-04
+437,SKU-00437,Rug Model 09,Home,Novara,7.58,EUR,113,Italy,True,2026-08-12
+438,SKU-00438,Coat Model 09,Clothing,Brightway,100.83,EUR,353,Italy,True,2026-06-01
+439,SKU-00439,Gym Bag Model 09,Sports,Novara,123.28,EUR,212,Germany,True,2026-12-05
+440,SKU-00440,Kettle Model 09,Kitchen,Novara,90.34,EUR,233,India,False,2026-06-16
+441,SKU-00441,Speaker Model 09,Electronics,Oakwell,150.95,EUR,163,Germany,True,2026-01-26
+442,SKU-00442,Desk Model 09,Home,Northstar,179.14,EUR,434,France,True,2026-11-26
+443,SKU-00443,Hat Model 09,Clothing,Everline,45.27,EUR,264,India,True,2026-06-18
+444,SKU-00444,Skipping Rope Model 09,Sports,Oakwell,109.46,EUR,118,China,True,2026-03-21
+445,SKU-00445,Bowl Model 09,Kitchen,Oakwell,166.04,EUR,14,Italy,True,2026-08-19
+446,SKU-00446,Charger Model 09,Electronics,Northstar,647.18,EUR,360,India,True,2026-05-25
+447,SKU-00447,Cabinet Model 09,Home,Northstar,177.42,EUR,295,Germany,True,2026-06-11
+448,SKU-00448,Scarf Model 09,Clothing,Northstar,53.28,EUR,134,China,True,2026-10-13
+449,SKU-00449,Exercise Mat Model 09,Sports,Brightway,154.77,EUR,58,France,True,2026-08-20
+450,SKU-00450,Cutting Board Model 09,Kitchen,Novara,47.27,EUR,470,Italy,True,2026-11-05
+451,SKU-00451,Laptop Model 10,Electronics,Everline,473.21,EUR,156,Germany,True,2026-06-23
+452,SKU-00452,Chair Model 10,Home,Oakwell,39.63,EUR,214,Italy,True,2026-10-13
+453,SKU-00453,T-shirt Model 10,Clothing,Oakwell,108.64,EUR,325,Italy,True,2026-09-06
+454,SKU-00454,Yoga Mat Model 10,Sports,Everline,124.96,EUR,95,France,False,2026-10-02
+455,SKU-00455,Pan Model 10,Kitchen,Northstar,217.05,EUR,248,India,True,2026-07-18
+456,SKU-00456,Monitor Model 10,Electronics,Oakwell,760.63,EUR,209,China,False,2026-12-27
+457,SKU-00457,Table Model 10,Home,Everline,113.74,EUR,42,Italy,True,2026-04-10
+458,SKU-00458,Jeans Model 10,Clothing,Everline,13.01,EUR,275,France,True,2026-08-19
+459,SKU-00459,Football Model 10,Sports,Oakwell,186.92,EUR,281,Italy,True,2026-10-04
+460,SKU-00460,Pot Model 10,Kitchen,Brightway,70.63,EUR,421,France,True,2026-12-15
+461,SKU-00461,Keyboard Model 10,Electronics,Oakwell,821.8,EUR,52,India,True,2026-01-15
+462,SKU-00462,Lamp Model 10,Home,Northstar,69.39,EUR,224,Germany,True,2026-04-26
+463,SKU-00463,Jacket Model 10,Clothing,Novara,185.72,EUR,440,Italy,False,2026-03-20
+464,SKU-00464,Tennis Racket Model 10,Sports,Everline,39.11,EUR,416,India,True,2026-10-12
+465,SKU-00465,Plate Model 10,Kitchen,Brightway,135.41,EUR,275,India,True,2026-12-10
+466,SKU-00466,Mouse Model 10,Electronics,Novara,437.55,EUR,487,Italy,True,2026-03-25
+467,SKU-00467,Shelf Model 10,Home,Northstar,197.49,EUR,141,India,True,2026-04-05
+468,SKU-00468,Sweater Model 10,Clothing,Everline,179.29,EUR,389,China,False,2026-03-19
+469,SKU-00469,Water Bottle Model 10,Sports,Oakwell,159.94,EUR,192,China,True,2026-11-26
+470,SKU-00470,Cup Model 10,Kitchen,Northstar,220.63,EUR,206,Italy,True,2026-12-12
+471,SKU-00471,Headphones Model 10,Electronics,Oakwell,684.77,EUR,167,Italy,True,2026-12-03
+472,SKU-00472,Mirror Model 10,Home,Oakwell,184.08,EUR,325,France,True,2026-09-13
+473,SKU-00473,Socks Model 10,Clothing,Oakwell,58.37,EUR,422,India,False,2026-05-11
+474,SKU-00474,Backpack Model 10,Sports,Novara,207.94,EUR,280,Italy,True,2026-10-28
+475,SKU-00475,Knife Set Model 10,Kitchen,Novara,123.91,EUR,457,Germany,True,2026-02-21
+476,SKU-00476,Tablet Model 10,Electronics,Oakwell,1176.92,EUR,8,Germany,True,2026-08-15
+477,SKU-00477,Clock Model 10,Home,Oakwell,5.17,EUR,103,India,True,2026-03-28
+478,SKU-00478,Shirt Model 10,Clothing,Novara,233.52,EUR,47,France,True,2026-02-12
+479,SKU-00479,Running Shoes Model 10,Sports,Everline,167.8,EUR,26,China,True,2026-12-23
+480,SKU-00480,Blender Model 10,Kitchen,Oakwell,190.03,EUR,335,Germany,True,2026-01-07
+481,SKU-00481,Router Model 10,Electronics,Everline,717.83,EUR,303,India,False,2026-01-01
+482,SKU-00482,Curtain Model 10,Home,Northstar,175.42,EUR,440,China,True,2026-08-03
+483,SKU-00483,Shorts Model 10,Clothing,Northstar,61.09,EUR,374,Germany,True,2026-06-12
+484,SKU-00484,Resistance Band Model 10,Sports,Everline,220.84,EUR,195,India,True,2026-02-17
+485,SKU-00485,Toaster Model 10,Kitchen,Brightway,143.01,EUR,332,India,False,2026-06-24
+486,SKU-00486,Webcam Model 10,Electronics,Everline,323.52,EUR,470,China,False,2026-04-03
+487,SKU-00487,Rug Model 10,Home,Everline,224.67,EUR,385,Germany,False,2026-06-14
+488,SKU-00488,Coat Model 10,Clothing,Everline,82.05,EUR,126,France,True,2026-04-18
+489,SKU-00489,Gym Bag Model 10,Sports,Brightway,152.24,EUR,145,Germany,True,2026-04-17
+490,SKU-00490,Kettle Model 10,Kitchen,Everline,153.7,EUR,382,China,True,2026-11-02
+491,SKU-00491,Speaker Model 10,Electronics,Everline,1176.78,EUR,253,China,True,2026-04-16
+492,SKU-00492,Desk Model 10,Home,Northstar,161.33,EUR,270,Germany,True,2026-06-05
+493,SKU-00493,Hat Model 10,Clothing,Brightway,99.78,EUR,215,France,True,2026-08-25
+494,SKU-00494,Skipping Rope Model 10,Sports,Brightway,22.88,EUR,34,Germany,True,2026-04-02
+495,SKU-00495,Bowl Model 10,Kitchen,Oakwell,231.03,EUR,259,France,False,2026-07-23
+496,SKU-00496,Charger Model 10,Electronics,Brightway,606.4,EUR,275,Italy,True,2026-05-03
+497,SKU-00497,Cabinet Model 10,Home,Brightway,80.93,EUR,471,India,True,2026-09-11
+498,SKU-00498,Scarf Model 10,Clothing,Northstar,100.73,EUR,158,China,True,2026-01-08
+499,SKU-00499,Exercise Mat Model 10,Sports,Oakwell,26.12,EUR,59,China,True,2026-05-22
+500,SKU-00500,Cutting Board Model 10,Kitchen,Everline,186.71,EUR,61,Germany,True,2026-12-01
+501,SKU-00501,Laptop Model 11,Electronics,Novara,249.93,EUR,267,Italy,True,2026-03-12
+502,SKU-00502,Chair Model 11,Home,Novara,36.1,EUR,375,Germany,True,2026-06-26
+503,SKU-00503,T-shirt Model 11,Clothing,Brightway,110.18,EUR,32,France,True,2026-08-15
+504,SKU-00504,Yoga Mat Model 11,Sports,Northstar,130.14,EUR,255,Italy,True,2026-06-06
+505,SKU-00505,Pan Model 11,Kitchen,Northstar,67.5,EUR,457,Italy,True,2026-04-24
+506,SKU-00506,Monitor Model 11,Electronics,Northstar,765.69,EUR,439,Germany,True,2026-01-16
+507,SKU-00507,Table Model 11,Home,Everline,94.17,EUR,91,Germany,False,2026-04-11
+508,SKU-00508,Jeans Model 11,Clothing,Novara,65.82,EUR,138,Germany,True,2026-02-17
+509,SKU-00509,Football Model 11,Sports,Northstar,169.96,EUR,91,India,True,2026-07-03
+510,SKU-00510,Pot Model 11,Kitchen,Novara,219.86,EUR,396,France,True,2026-02-18
+511,SKU-00511,Keyboard Model 11,Electronics,Novara,687.84,EUR,102,France,True,2026-12-20
+512,SKU-00512,Lamp Model 11,Home,Novara,64.43,EUR,302,China,True,2026-12-18
+513,SKU-00513,Jacket Model 11,Clothing,Everline,191.32,EUR,77,Germany,False,2026-01-08
+514,SKU-00514,Tennis Racket Model 11,Sports,Northstar,137.68,EUR,486,France,True,2026-11-13
+515,SKU-00515,Plate Model 11,Kitchen,Novara,213.01,EUR,53,India,True,2026-07-16
+516,SKU-00516,Mouse Model 11,Electronics,Everline,1441.97,EUR,364,France,True,2026-01-08
+517,SKU-00517,Shelf Model 11,Home,Brightway,224.84,EUR,211,France,False,2026-12-03
+518,SKU-00518,Sweater Model 11,Clothing,Brightway,147.29,EUR,68,China,True,2026-10-19
+519,SKU-00519,Water Bottle Model 11,Sports,Everline,20.26,EUR,121,France,True,2026-06-26
+520,SKU-00520,Cup Model 11,Kitchen,Novara,101.27,EUR,162,China,True,2026-04-03
+521,SKU-00521,Headphones Model 11,Electronics,Everline,1415.61,EUR,399,Italy,True,2026-03-04
+522,SKU-00522,Mirror Model 11,Home,Oakwell,45.27,EUR,160,China,True,2026-09-12
+523,SKU-00523,Socks Model 11,Clothing,Everline,241.34,EUR,231,France,False,2026-05-28
+524,SKU-00524,Backpack Model 11,Sports,Everline,34.38,EUR,413,France,True,2026-04-27
+525,SKU-00525,Knife Set Model 11,Kitchen,Everline,214.86,EUR,46,India,True,2026-07-17
+526,SKU-00526,Tablet Model 11,Electronics,Novara,78.18,EUR,133,India,True,2026-07-28
+527,SKU-00527,Clock Model 11,Home,Brightway,115.79,EUR,127,Germany,False,2026-02-26
+528,SKU-00528,Shirt Model 11,Clothing,Northstar,199.48,EUR,6,Germany,True,2026-03-07
+529,SKU-00529,Running Shoes Model 11,Sports,Novara,206.8,EUR,351,Germany,True,2026-02-01
+530,SKU-00530,Blender Model 11,Kitchen,Everline,249.3,EUR,462,China,True,2026-02-28
+531,SKU-00531,Router Model 11,Electronics,Novara,1244.89,EUR,62,Germany,False,2026-01-06
+532,SKU-00532,Curtain Model 11,Home,Oakwell,231.41,EUR,420,China,False,2026-01-13
+533,SKU-00533,Shorts Model 11,Clothing,Everline,172.39,EUR,181,India,True,2026-05-09
+534,SKU-00534,Resistance Band Model 11,Sports,Everline,114.27,EUR,17,Italy,True,2026-11-10
+535,SKU-00535,Toaster Model 11,Kitchen,Brightway,127.23,EUR,245,Germany,True,2026-05-13
+536,SKU-00536,Webcam Model 11,Electronics,Everline,210.17,EUR,329,Italy,True,2026-11-26
+537,SKU-00537,Rug Model 11,Home,Northstar,138.2,EUR,195,France,False,2026-09-26
+538,SKU-00538,Coat Model 11,Clothing,Brightway,123.75,EUR,257,France,False,2026-05-06
+539,SKU-00539,Gym Bag Model 11,Sports,Brightway,11.39,EUR,112,Germany,True,2026-01-26
+540,SKU-00540,Kettle Model 11,Kitchen,Brightway,247.93,EUR,183,Italy,True,2026-03-04
+541,SKU-00541,Speaker Model 11,Electronics,Everline,375.55,EUR,136,Italy,True,2026-04-19
+542,SKU-00542,Desk Model 11,Home,Oakwell,212.39,EUR,181,India,True,2026-04-19
+543,SKU-00543,Hat Model 11,Clothing,Novara,82.91,EUR,467,Italy,True,2026-12-23
+544,SKU-00544,Skipping Rope Model 11,Sports,Brightway,91.16,EUR,288,India,True,2026-08-18
+545,SKU-00545,Bowl Model 11,Kitchen,Oakwell,80.72,EUR,19,Germany,True,2026-04-20
+546,SKU-00546,Charger Model 11,Electronics,Brightway,332.12,EUR,244,Germany,True,2026-10-07
+547,SKU-00547,Cabinet Model 11,Home,Novara,202.58,EUR,367,India,True,2026-01-01
+548,SKU-00548,Scarf Model 11,Clothing,Everline,41.19,EUR,396,Germany,True,2026-02-12
+549,SKU-00549,Exercise Mat Model 11,Sports,Oakwell,177.61,EUR,300,Germany,True,2026-05-11
+550,SKU-00550,Cutting Board Model 11,Kitchen,Everline,38.43,EUR,374,China,False,2026-11-11
+551,SKU-00551,Laptop Model 12,Electronics,Brightway,265.43,EUR,355,Italy,True,2026-04-22
+552,SKU-00552,Chair Model 12,Home,Everline,149.29,EUR,193,France,True,2026-03-06
+553,SKU-00553,T-shirt Model 12,Clothing,Brightway,183.56,EUR,200,Italy,True,2026-03-20
+554,SKU-00554,Yoga Mat Model 12,Sports,Brightway,82.96,EUR,113,Italy,True,2026-08-05
+555,SKU-00555,Pan Model 12,Kitchen,Northstar,86.14,EUR,121,France,True,2026-03-21
+556,SKU-00556,Monitor Model 12,Electronics,Northstar,1328.55,EUR,420,France,False,2026-01-09
+557,SKU-00557,Table Model 12,Home,Northstar,56.37,EUR,179,France,True,2026-12-01
+558,SKU-00558,Jeans Model 12,Clothing,Oakwell,16.8,EUR,375,China,True,2026-07-16
+559,SKU-00559,Football Model 12,Sports,Novara,221.03,EUR,279,China,True,2026-08-26
+560,SKU-00560,Pot Model 12,Kitchen,Everline,216.69,EUR,83,China,True,2026-01-10
+561,SKU-00561,Keyboard Model 12,Electronics,Novara,35.02,EUR,487,Germany,True,2026-06-06
+562,SKU-00562,Lamp Model 12,Home,Everline,222.54,EUR,374,Germany,True,2026-06-20
+563,SKU-00563,Jacket Model 12,Clothing,Oakwell,246.39,EUR,360,Germany,False,2026-11-06
+564,SKU-00564,Tennis Racket Model 12,Sports,Oakwell,153.79,EUR,80,Germany,True,2026-06-07
+565,SKU-00565,Plate Model 12,Kitchen,Oakwell,243.73,EUR,356,Italy,True,2026-11-10
+566,SKU-00566,Mouse Model 12,Electronics,Northstar,449.61,EUR,25,China,False,2026-03-02
+567,SKU-00567,Shelf Model 12,Home,Oakwell,93.4,EUR,44,France,False,2026-04-04
+568,SKU-00568,Sweater Model 12,Clothing,Everline,11.31,EUR,326,France,True,2026-08-28
+569,SKU-00569,Water Bottle Model 12,Sports,Oakwell,33.3,EUR,241,China,True,2026-02-21
+570,SKU-00570,Cup Model 12,Kitchen,Everline,138.31,EUR,189,China,True,2026-03-15
+571,SKU-00571,Headphones Model 12,Electronics,Oakwell,71.7,EUR,238,France,True,2026-05-19
+572,SKU-00572,Mirror Model 12,Home,Northstar,20.1,EUR,43,France,False,2026-10-08
+573,SKU-00573,Socks Model 12,Clothing,Oakwell,140.63,EUR,419,Italy,False,2026-09-22
+574,SKU-00574,Backpack Model 12,Sports,Oakwell,217.39,EUR,293,India,False,2026-05-03
+575,SKU-00575,Knife Set Model 12,Kitchen,Northstar,101.73,EUR,257,Italy,True,2026-02-25
+576,SKU-00576,Tablet Model 12,Electronics,Everline,676.31,EUR,497,India,True,2026-03-02
+577,SKU-00577,Clock Model 12,Home,Oakwell,108.73,EUR,103,India,True,2026-06-24
+578,SKU-00578,Shirt Model 12,Clothing,Northstar,228.97,EUR,44,China,False,2026-09-11
+579,SKU-00579,Running Shoes Model 12,Sports,Brightway,214.87,EUR,234,Germany,False,2026-02-14
+580,SKU-00580,Blender Model 12,Kitchen,Brightway,41.66,EUR,301,Italy,True,2026-02-19
+581,SKU-00581,Router Model 12,Electronics,Novara,1170.42,EUR,444,Italy,True,2026-07-09
+582,SKU-00582,Curtain Model 12,Home,Oakwell,98.85,EUR,292,Italy,False,2026-01-06
+583,SKU-00583,Shorts Model 12,Clothing,Everline,72.48,EUR,316,Italy,False,2026-01-13
+584,SKU-00584,Resistance Band Model 12,Sports,Novara,222.95,EUR,353,India,True,2026-12-16
+585,SKU-00585,Toaster Model 12,Kitchen,Novara,230.6,EUR,10,France,True,2026-05-09
+586,SKU-00586,Webcam Model 12,Electronics,Northstar,1265.06,EUR,497,India,True,2026-05-24
+587,SKU-00587,Rug Model 12,Home,Novara,113.56,EUR,137,China,True,2026-04-15
+588,SKU-00588,Coat Model 12,Clothing,Oakwell,56.79,EUR,379,China,True,2026-01-17
+589,SKU-00589,Gym Bag Model 12,Sports,Northstar,198.92,EUR,159,Italy,False,2026-03-25
+590,SKU-00590,Kettle Model 12,Kitchen,Brightway,213.57,EUR,14,India,True,2026-04-27
+591,SKU-00591,Speaker Model 12,Electronics,Northstar,91.15,EUR,233,Germany,True,2026-12-07
+592,SKU-00592,Desk Model 12,Home,Oakwell,72.12,EUR,258,China,True,2026-11-01
+593,SKU-00593,Hat Model 12,Clothing,Oakwell,64.27,EUR,304,China,True,2026-08-19
+594,SKU-00594,Skipping Rope Model 12,Sports,Novara,140.08,EUR,83,France,True,2026-05-01
+595,SKU-00595,Bowl Model 12,Kitchen,Everline,99.71,EUR,437,Italy,True,2026-04-21
+596,SKU-00596,Charger Model 12,Electronics,Everline,341.54,EUR,137,China,True,2026-11-01
+597,SKU-00597,Cabinet Model 12,Home,Everline,121.15,EUR,331,India,True,2026-04-09
+598,SKU-00598,Scarf Model 12,Clothing,Novara,154.04,EUR,364,France,False,2026-07-28
+599,SKU-00599,Exercise Mat Model 12,Sports,Novara,90.43,EUR,111,China,True,2026-11-17
+600,SKU-00600,Cutting Board Model 12,Kitchen,Oakwell,206.96,EUR,299,Germany,True,2026-09-22
+601,SKU-00601,Laptop Model 13,Electronics,Novara,1449.9,EUR,287,Italy,True,2026-05-22
+602,SKU-00602,Chair Model 13,Home,Northstar,31.49,EUR,172,France,True,2026-05-09
+603,SKU-00603,T-shirt Model 13,Clothing,Novara,165.75,EUR,96,India,True,2026-01-26
+604,SKU-00604,Yoga Mat Model 13,Sports,Brightway,215.04,EUR,206,France,True,2026-12-01
+605,SKU-00605,Pan Model 13,Kitchen,Novara,165.57,EUR,132,China,False,2026-07-24
+606,SKU-00606,Monitor Model 13,Electronics,Brightway,57.8,EUR,417,India,True,2026-12-23
+607,SKU-00607,Table Model 13,Home,Brightway,59.48,EUR,326,China,True,2026-09-10
+608,SKU-00608,Jeans Model 13,Clothing,Brightway,212.13,EUR,92,France,True,2026-08-05
+609,SKU-00609,Football Model 13,Sports,Brightway,186.53,EUR,390,India,True,2026-11-03
+610,SKU-00610,Pot Model 13,Kitchen,Everline,59.45,EUR,381,France,False,2026-06-12
+611,SKU-00611,Keyboard Model 13,Electronics,Novara,394.54,EUR,237,Germany,False,2026-01-28
+612,SKU-00612,Lamp Model 13,Home,Brightway,160.43,EUR,483,Italy,True,2026-08-07
+613,SKU-00613,Jacket Model 13,Clothing,Oakwell,127.62,EUR,271,France,False,2026-01-28
+614,SKU-00614,Tennis Racket Model 13,Sports,Everline,214.29,EUR,102,France,False,2026-10-15
+615,SKU-00615,Plate Model 13,Kitchen,Everline,40.09,EUR,398,Germany,False,2026-06-21
+616,SKU-00616,Mouse Model 13,Electronics,Novara,1480.03,EUR,324,Germany,True,2026-08-09
+617,SKU-00617,Shelf Model 13,Home,Everline,56.3,EUR,295,India,False,2026-02-05
+618,SKU-00618,Sweater Model 13,Clothing,Oakwell,155.55,EUR,206,China,False,2026-07-01
+619,SKU-00619,Water Bottle Model 13,Sports,Everline,14.24,EUR,374,France,True,2026-06-25
+620,SKU-00620,Cup Model 13,Kitchen,Everline,209.14,EUR,9,Germany,True,2026-04-23
+621,SKU-00621,Headphones Model 13,Electronics,Novara,1316.09,EUR,66,Germany,False,2026-09-19
+622,SKU-00622,Mirror Model 13,Home,Northstar,80.0,EUR,421,Germany,True,2026-05-15
+623,SKU-00623,Socks Model 13,Clothing,Brightway,183.32,EUR,268,France,False,2026-11-05
+624,SKU-00624,Backpack Model 13,Sports,Oakwell,88.97,EUR,183,India,True,2026-07-01
+625,SKU-00625,Knife Set Model 13,Kitchen,Everline,60.96,EUR,108,Germany,True,2026-02-12
+626,SKU-00626,Tablet Model 13,Electronics,Northstar,1068.11,EUR,192,France,True,2026-10-02
+627,SKU-00627,Clock Model 13,Home,Northstar,167.18,EUR,24,Germany,False,2026-08-13
+628,SKU-00628,Shirt Model 13,Clothing,Novara,35.28,EUR,242,India,True,2026-12-22
+629,SKU-00629,Running Shoes Model 13,Sports,Novara,159.43,EUR,215,Germany,True,2026-10-20
+630,SKU-00630,Blender Model 13,Kitchen,Oakwell,176.68,EUR,425,Germany,True,2026-05-04
+631,SKU-00631,Router Model 13,Electronics,Oakwell,1178.22,EUR,101,Italy,True,2026-05-27
+632,SKU-00632,Curtain Model 13,Home,Everline,133.17,EUR,183,China,True,2026-03-02
+633,SKU-00633,Shorts Model 13,Clothing,Everline,139.29,EUR,352,China,True,2026-04-01
+634,SKU-00634,Resistance Band Model 13,Sports,Northstar,8.12,EUR,464,Germany,False,2026-03-03
+635,SKU-00635,Toaster Model 13,Kitchen,Northstar,195.98,EUR,370,Germany,True,2026-11-08
+636,SKU-00636,Webcam Model 13,Electronics,Novara,687.84,EUR,135,China,True,2026-02-27
+637,SKU-00637,Rug Model 13,Home,Northstar,47.8,EUR,436,France,True,2026-11-11
+638,SKU-00638,Coat Model 13,Clothing,Northstar,109.37,EUR,48,Germany,True,2026-03-22
+639,SKU-00639,Gym Bag Model 13,Sports,Novara,163.56,EUR,183,China,True,2026-12-03
+640,SKU-00640,Kettle Model 13,Kitchen,Novara,96.29,EUR,93,Germany,False,2026-07-15
+641,SKU-00641,Speaker Model 13,Electronics,Oakwell,411.39,EUR,353,China,False,2026-11-26
+642,SKU-00642,Desk Model 13,Home,Everline,45.86,EUR,356,Germany,True,2026-02-14
+643,SKU-00643,Hat Model 13,Clothing,Oakwell,228.25,EUR,410,Italy,False,2026-03-20
+644,SKU-00644,Skipping Rope Model 13,Sports,Novara,98.04,EUR,313,Germany,True,2026-08-16
+645,SKU-00645,Bowl Model 13,Kitchen,Oakwell,32.67,EUR,225,Germany,True,2026-05-21
+646,SKU-00646,Charger Model 13,Electronics,Brightway,474.79,EUR,392,Italy,True,2026-11-28
+647,SKU-00647,Cabinet Model 13,Home,Brightway,87.88,EUR,352,Italy,True,2026-07-22
+648,SKU-00648,Scarf Model 13,Clothing,Oakwell,183.03,EUR,177,China,True,2026-09-20
+649,SKU-00649,Exercise Mat Model 13,Sports,Everline,18.37,EUR,258,China,False,2026-03-03
+650,SKU-00650,Cutting Board Model 13,Kitchen,Novara,189.1,EUR,123,France,True,2026-01-17
+651,SKU-00651,Laptop Model 14,Electronics,Oakwell,337.95,EUR,206,India,True,2026-08-15
+652,SKU-00652,Chair Model 14,Home,Oakwell,201.31,EUR,45,China,False,2026-06-04
+653,SKU-00653,T-shirt Model 14,Clothing,Northstar,245.26,EUR,52,China,False,2026-01-18
+654,SKU-00654,Yoga Mat Model 14,Sports,Northstar,139.53,EUR,405,Italy,True,2026-09-18
+655,SKU-00655,Pan Model 14,Kitchen,Oakwell,55.68,EUR,486,France,True,2026-01-27
+656,SKU-00656,Monitor Model 14,Electronics,Oakwell,338.26,EUR,169,Italy,False,2026-12-22
+657,SKU-00657,Table Model 14,Home,Oakwell,94.01,EUR,58,Germany,True,2026-01-11
+658,SKU-00658,Jeans Model 14,Clothing,Novara,92.01,EUR,280,Italy,True,2026-12-04
+659,SKU-00659,Football Model 14,Sports,Everline,16.22,EUR,252,India,False,2026-02-09
+660,SKU-00660,Pot Model 14,Kitchen,Everline,154.66,EUR,61,China,True,2026-08-27
+661,SKU-00661,Keyboard Model 14,Electronics,Novara,1173.22,EUR,55,China,True,2026-11-27
+662,SKU-00662,Lamp Model 14,Home,Northstar,169.67,EUR,395,China,False,2026-11-19
+663,SKU-00663,Jacket Model 14,Clothing,Everline,239.27,EUR,493,China,True,2026-09-24
+664,SKU-00664,Tennis Racket Model 14,Sports,Oakwell,16.9,EUR,429,Italy,False,2026-09-25
+665,SKU-00665,Plate Model 14,Kitchen,Everline,230.68,EUR,354,Italy,True,2026-12-27
+666,SKU-00666,Mouse Model 14,Electronics,Oakwell,196.93,EUR,336,Italy,True,2026-09-13
+667,SKU-00667,Shelf Model 14,Home,Brightway,107.57,EUR,468,India,True,2026-07-11
+668,SKU-00668,Sweater Model 14,Clothing,Oakwell,242.77,EUR,412,India,True,2026-07-20
+669,SKU-00669,Water Bottle Model 14,Sports,Brightway,176.5,EUR,153,Italy,True,2026-12-24
+670,SKU-00670,Cup Model 14,Kitchen,Everline,234.2,EUR,102,India,True,2026-11-12
+671,SKU-00671,Headphones Model 14,Electronics,Everline,1382.18,EUR,363,India,True,2026-12-04
+672,SKU-00672,Mirror Model 14,Home,Brightway,191.39,EUR,245,Italy,False,2026-11-24
+673,SKU-00673,Socks Model 14,Clothing,Brightway,224.0,EUR,146,China,True,2026-09-04
+674,SKU-00674,Backpack Model 14,Sports,Everline,11.19,EUR,27,Germany,True,2026-05-25
+675,SKU-00675,Knife Set Model 14,Kitchen,Novara,197.46,EUR,349,France,True,2026-01-23
+676,SKU-00676,Tablet Model 14,Electronics,Everline,1177.61,EUR,385,Italy,True,2026-06-27
+677,SKU-00677,Clock Model 14,Home,Brightway,115.89,EUR,444,Italy,True,2026-12-21
+678,SKU-00678,Shirt Model 14,Clothing,Everline,142.51,EUR,261,France,True,2026-07-13
+679,SKU-00679,Running Shoes Model 14,Sports,Novara,107.06,EUR,494,Italy,True,2026-01-24
+680,SKU-00680,Blender Model 14,Kitchen,Brightway,66.58,EUR,444,China,True,2026-11-23
+681,SKU-00681,Router Model 14,Electronics,Novara,1065.77,EUR,386,Italy,True,2026-12-07
+682,SKU-00682,Curtain Model 14,Home,Everline,77.07,EUR,349,Germany,True,2026-03-24
+683,SKU-00683,Shorts Model 14,Clothing,Oakwell,130.89,EUR,20,China,True,2026-09-09
+684,SKU-00684,Resistance Band Model 14,Sports,Brightway,36.87,EUR,433,France,True,2026-06-15
+685,SKU-00685,Toaster Model 14,Kitchen,Everline,178.87,EUR,20,India,True,2026-10-02
+686,SKU-00686,Webcam Model 14,Electronics,Brightway,1161.62,EUR,431,France,False,2026-10-18
+687,SKU-00687,Rug Model 14,Home,Novara,92.73,EUR,269,India,True,2026-09-03
+688,SKU-00688,Coat Model 14,Clothing,Everline,197.63,EUR,212,Italy,False,2026-02-12
+689,SKU-00689,Gym Bag Model 14,Sports,Everline,59.19,EUR,339,France,True,2026-06-10
+690,SKU-00690,Kettle Model 14,Kitchen,Brightway,58.52,EUR,271,China,True,2026-02-22
+691,SKU-00691,Speaker Model 14,Electronics,Everline,522.28,EUR,463,Italy,True,2026-01-22
+692,SKU-00692,Desk Model 14,Home,Oakwell,221.99,EUR,468,Germany,False,2026-05-18
+693,SKU-00693,Hat Model 14,Clothing,Northstar,182.37,EUR,466,Italy,True,2026-09-26
+694,SKU-00694,Skipping Rope Model 14,Sports,Oakwell,129.64,EUR,22,France,True,2026-06-17
+695,SKU-00695,Bowl Model 14,Kitchen,Northstar,25.17,EUR,85,Italy,True,2026-11-03
+696,SKU-00696,Charger Model 14,Electronics,Everline,320.12,EUR,442,China,True,2026-04-18
+697,SKU-00697,Cabinet Model 14,Home,Oakwell,208.04,EUR,331,Germany,True,2026-01-15
+698,SKU-00698,Scarf Model 14,Clothing,Northstar,180.63,EUR,44,Germany,True,2026-03-26
+699,SKU-00699,Exercise Mat Model 14,Sports,Northstar,66.72,EUR,294,India,True,2026-07-13
+700,SKU-00700,Cutting Board Model 14,Kitchen,Oakwell,115.53,EUR,221,France,True,2026-07-22
+701,SKU-00701,Laptop Model 15,Electronics,Northstar,181.87,EUR,328,Italy,True,2026-12-19
+702,SKU-00702,Chair Model 15,Home,Northstar,16.15,EUR,183,Italy,True,2026-05-26
+703,SKU-00703,T-shirt Model 15,Clothing,Brightway,173.04,EUR,44,France,False,2026-07-13
+704,SKU-00704,Yoga Mat Model 15,Sports,Northstar,206.42,EUR,242,India,True,2026-03-24
+705,SKU-00705,Pan Model 15,Kitchen,Brightway,100.79,EUR,151,India,True,2026-11-26
+706,SKU-00706,Monitor Model 15,Electronics,Novara,1301.37,EUR,490,Germany,True,2026-02-02
+707,SKU-00707,Table Model 15,Home,Brightway,6.23,EUR,201,Italy,True,2026-05-07
+708,SKU-00708,Jeans Model 15,Clothing,Novara,188.33,EUR,108,China,True,2026-03-06
+709,SKU-00709,Football Model 15,Sports,Novara,59.09,EUR,99,Germany,True,2026-11-26
+710,SKU-00710,Pot Model 15,Kitchen,Northstar,143.99,EUR,435,Italy,False,2026-11-18
+711,SKU-00711,Keyboard Model 15,Electronics,Northstar,114.35,EUR,128,Germany,True,2026-12-19
+712,SKU-00712,Lamp Model 15,Home,Novara,124.36,EUR,182,India,True,2026-02-10
+713,SKU-00713,Jacket Model 15,Clothing,Everline,156.78,EUR,162,China,False,2026-06-20
+714,SKU-00714,Tennis Racket Model 15,Sports,Brightway,166.56,EUR,78,Italy,True,2026-06-14
+715,SKU-00715,Plate Model 15,Kitchen,Novara,46.32,EUR,126,India,False,2026-05-27
+716,SKU-00716,Mouse Model 15,Electronics,Novara,542.43,EUR,449,China,False,2026-08-12
+717,SKU-00717,Shelf Model 15,Home,Oakwell,194.82,EUR,282,Germany,True,2026-11-20
+718,SKU-00718,Sweater Model 15,Clothing,Novara,25.08,EUR,439,India,True,2026-05-24
+719,SKU-00719,Water Bottle Model 15,Sports,Northstar,222.15,EUR,372,Germany,True,2026-09-21
+720,SKU-00720,Cup Model 15,Kitchen,Brightway,12.64,EUR,296,China,True,2026-01-18
+721,SKU-00721,Headphones Model 15,Electronics,Brightway,394.62,EUR,241,India,True,2026-07-08
+722,SKU-00722,Mirror Model 15,Home,Brightway,223.4,EUR,375,France,True,2026-08-17
+723,SKU-00723,Socks Model 15,Clothing,Oakwell,130.05,EUR,186,Italy,True,2026-11-08
+724,SKU-00724,Backpack Model 15,Sports,Brightway,212.76,EUR,350,India,True,2026-08-06
+725,SKU-00725,Knife Set Model 15,Kitchen,Brightway,48.89,EUR,337,India,False,2026-06-02
+726,SKU-00726,Tablet Model 15,Electronics,Oakwell,332.13,EUR,118,Germany,True,2026-06-08
+727,SKU-00727,Clock Model 15,Home,Everline,15.49,EUR,265,France,False,2026-08-15
+728,SKU-00728,Shirt Model 15,Clothing,Northstar,220.98,EUR,332,France,True,2026-12-17
+729,SKU-00729,Running Shoes Model 15,Sports,Novara,160.22,EUR,427,France,True,2026-07-21
+730,SKU-00730,Blender Model 15,Kitchen,Brightway,97.74,EUR,334,Germany,True,2026-07-08
+731,SKU-00731,Router Model 15,Electronics,Novara,776.98,EUR,418,France,False,2026-08-20
+732,SKU-00732,Curtain Model 15,Home,Everline,6.62,EUR,225,India,True,2026-02-17
+733,SKU-00733,Shorts Model 15,Clothing,Everline,162.65,EUR,76,India,True,2026-06-20
+734,SKU-00734,Resistance Band Model 15,Sports,Northstar,180.74,EUR,338,India,False,2026-06-24
+735,SKU-00735,Toaster Model 15,Kitchen,Oakwell,32.77,EUR,245,India,True,2026-11-27
+736,SKU-00736,Webcam Model 15,Electronics,Everline,619.29,EUR,22,India,True,2026-03-21
+737,SKU-00737,Rug Model 15,Home,Brightway,130.6,EUR,75,Germany,True,2026-05-06
+738,SKU-00738,Coat Model 15,Clothing,Oakwell,131.58,EUR,306,Italy,True,2026-12-24
+739,SKU-00739,Gym Bag Model 15,Sports,Novara,167.13,EUR,484,Germany,True,2026-08-20
+740,SKU-00740,Kettle Model 15,Kitchen,Oakwell,248.23,EUR,87,India,False,2026-10-05
+741,SKU-00741,Speaker Model 15,Electronics,Everline,1192.95,EUR,319,Italy,True,2026-03-24
+742,SKU-00742,Desk Model 15,Home,Oakwell,172.97,EUR,305,Italy,True,2026-04-13
+743,SKU-00743,Hat Model 15,Clothing,Northstar,99.44,EUR,8,India,False,2026-03-20
+744,SKU-00744,Skipping Rope Model 15,Sports,Oakwell,28.59,EUR,461,Italy,True,2026-09-17
+745,SKU-00745,Bowl Model 15,Kitchen,Northstar,189.33,EUR,246,India,True,2026-11-21
+746,SKU-00746,Charger Model 15,Electronics,Oakwell,650.09,EUR,189,Germany,False,2026-04-26
+747,SKU-00747,Cabinet Model 15,Home,Oakwell,123.12,EUR,179,Italy,True,2026-07-05
+748,SKU-00748,Scarf Model 15,Clothing,Everline,67.36,EUR,465,Germany,True,2026-10-18
+749,SKU-00749,Exercise Mat Model 15,Sports,Everline,105.12,EUR,2,Germany,True,2026-09-01
+750,SKU-00750,Cutting Board Model 15,Kitchen,Everline,96.88,EUR,352,France,False,2026-06-04
+751,SKU-00751,Laptop Model 16,Electronics,Brightway,236.39,EUR,129,France,False,2026-10-12
+752,SKU-00752,Chair Model 16,Home,Oakwell,154.91,EUR,386,India,False,2026-09-26
+753,SKU-00753,T-shirt Model 16,Clothing,Everline,141.6,EUR,189,Italy,False,2026-05-10
+754,SKU-00754,Yoga Mat Model 16,Sports,Oakwell,146.52,EUR,376,India,True,2026-12-08
+755,SKU-00755,Pan Model 16,Kitchen,Everline,114.42,EUR,51,India,False,2026-06-26
+756,SKU-00756,Monitor Model 16,Electronics,Northstar,828.11,EUR,82,China,True,2026-02-27
+757,SKU-00757,Table Model 16,Home,Brightway,40.61,EUR,222,Germany,True,2026-05-08
+758,SKU-00758,Jeans Model 16,Clothing,Brightway,95.85,EUR,19,China,False,2026-10-21
+759,SKU-00759,Football Model 16,Sports,Brightway,132.65,EUR,29,India,False,2026-08-01
+760,SKU-00760,Pot Model 16,Kitchen,Brightway,54.42,EUR,146,India,True,2026-10-17
+761,SKU-00761,Keyboard Model 16,Electronics,Everline,776.14,EUR,314,India,True,2026-06-08
+762,SKU-00762,Lamp Model 16,Home,Everline,165.48,EUR,44,France,False,2026-06-22
+763,SKU-00763,Jacket Model 16,Clothing,Brightway,101.81,EUR,102,Italy,True,2026-12-23
+764,SKU-00764,Tennis Racket Model 16,Sports,Northstar,21.81,EUR,281,France,True,2026-06-27
+765,SKU-00765,Plate Model 16,Kitchen,Brightway,72.74,EUR,493,India,False,2026-07-19
+766,SKU-00766,Mouse Model 16,Electronics,Everline,11.95,EUR,208,Italy,True,2026-09-03
+767,SKU-00767,Shelf Model 16,Home,Novara,128.28,EUR,484,Germany,True,2026-09-27
+768,SKU-00768,Sweater Model 16,Clothing,Novara,199.38,EUR,355,China,False,2026-10-16
+769,SKU-00769,Water Bottle Model 16,Sports,Novara,193.64,EUR,492,China,False,2026-10-28
+770,SKU-00770,Cup Model 16,Kitchen,Northstar,11.7,EUR,132,Germany,False,2026-11-26
+771,SKU-00771,Headphones Model 16,Electronics,Everline,1491.33,EUR,409,France,False,2026-06-17
+772,SKU-00772,Mirror Model 16,Home,Novara,136.23,EUR,127,France,True,2026-07-22
+773,SKU-00773,Socks Model 16,Clothing,Novara,188.45,EUR,38,Italy,True,2026-08-11
+774,SKU-00774,Backpack Model 16,Sports,Brightway,91.62,EUR,137,India,True,2026-08-24
+775,SKU-00775,Knife Set Model 16,Kitchen,Everline,53.92,EUR,446,France,True,2026-04-07
+776,SKU-00776,Tablet Model 16,Electronics,Brightway,1253.24,EUR,182,India,True,2026-02-03
+777,SKU-00777,Clock Model 16,Home,Oakwell,170.57,EUR,314,Germany,True,2026-08-12
+778,SKU-00778,Shirt Model 16,Clothing,Oakwell,157.06,EUR,459,Italy,True,2026-08-06
+779,SKU-00779,Running Shoes Model 16,Sports,Brightway,246.18,EUR,143,China,True,2026-10-05
+780,SKU-00780,Blender Model 16,Kitchen,Oakwell,18.27,EUR,244,Italy,True,2026-09-12
+781,SKU-00781,Router Model 16,Electronics,Everline,593.61,EUR,234,Germany,False,2026-06-23
+782,SKU-00782,Curtain Model 16,Home,Everline,7.06,EUR,194,Italy,True,2026-06-12
+783,SKU-00783,Shorts Model 16,Clothing,Novara,155.13,EUR,95,Italy,True,2026-04-09
+784,SKU-00784,Resistance Band Model 16,Sports,Brightway,120.48,EUR,175,France,True,2026-08-14
+785,SKU-00785,Toaster Model 16,Kitchen,Novara,56.58,EUR,186,China,True,2026-08-06
+786,SKU-00786,Webcam Model 16,Electronics,Brightway,859.26,EUR,351,India,True,2026-12-09
+787,SKU-00787,Rug Model 16,Home,Brightway,202.0,EUR,221,China,True,2026-03-26
+788,SKU-00788,Coat Model 16,Clothing,Everline,239.99,EUR,242,Germany,True,2026-07-16
+789,SKU-00789,Gym Bag Model 16,Sports,Brightway,37.95,EUR,273,France,False,2026-05-09
+790,SKU-00790,Kettle Model 16,Kitchen,Brightway,142.72,EUR,24,China,True,2026-12-06
+791,SKU-00791,Speaker Model 16,Electronics,Novara,94.75,EUR,243,Germany,False,2026-12-11
+792,SKU-00792,Desk Model 16,Home,Novara,68.64,EUR,286,Italy,True,2026-06-01
+793,SKU-00793,Hat Model 16,Clothing,Novara,105.88,EUR,444,Italy,True,2026-10-19
+794,SKU-00794,Skipping Rope Model 16,Sports,Brightway,164.22,EUR,89,France,True,2026-06-22
+795,SKU-00795,Bowl Model 16,Kitchen,Oakwell,130.06,EUR,455,Germany,False,2026-10-10
+796,SKU-00796,Charger Model 16,Electronics,Everline,698.31,EUR,444,India,True,2026-07-21
+797,SKU-00797,Cabinet Model 16,Home,Oakwell,155.02,EUR,434,Germany,True,2026-03-11
+798,SKU-00798,Scarf Model 16,Clothing,Novara,60.91,EUR,334,France,True,2026-10-21
+799,SKU-00799,Exercise Mat Model 16,Sports,Oakwell,101.89,EUR,399,France,False,2026-07-06
+800,SKU-00800,Cutting Board Model 16,Kitchen,Northstar,50.05,EUR,64,India,True,2026-12-23
+801,SKU-00801,Laptop Model 17,Electronics,Everline,1125.86,EUR,85,China,True,2026-02-03
+802,SKU-00802,Chair Model 17,Home,Oakwell,234.51,EUR,280,Germany,True,2026-07-17
+803,SKU-00803,T-shirt Model 17,Clothing,Northstar,192.42,EUR,53,France,True,2026-02-21
+804,SKU-00804,Yoga Mat Model 17,Sports,Oakwell,233.24,EUR,158,India,True,2026-12-10
+805,SKU-00805,Pan Model 17,Kitchen,Everline,113.57,EUR,67,Italy,True,2026-01-02
+806,SKU-00806,Monitor Model 17,Electronics,Novara,997.01,EUR,442,China,False,2026-09-09
+807,SKU-00807,Table Model 17,Home,Everline,139.39,EUR,496,Italy,True,2026-10-20
+808,SKU-00808,Jeans Model 17,Clothing,Brightway,116.85,EUR,222,Italy,True,2026-06-16
+809,SKU-00809,Football Model 17,Sports,Northstar,137.22,EUR,226,France,True,2026-07-09
+810,SKU-00810,Pot Model 17,Kitchen,Northstar,43.15,EUR,0,Italy,True,2026-06-10
+811,SKU-00811,Keyboard Model 17,Electronics,Northstar,706.45,EUR,352,China,False,2026-05-01
+812,SKU-00812,Lamp Model 17,Home,Novara,192.64,EUR,305,India,True,2026-09-12
+813,SKU-00813,Jacket Model 17,Clothing,Brightway,51.2,EUR,223,China,True,2026-03-23
+814,SKU-00814,Tennis Racket Model 17,Sports,Oakwell,185.59,EUR,424,China,True,2026-05-03
+815,SKU-00815,Plate Model 17,Kitchen,Everline,108.45,EUR,264,Italy,True,2026-05-21
+816,SKU-00816,Mouse Model 17,Electronics,Novara,1115.68,EUR,211,India,True,2026-03-05
+817,SKU-00817,Shelf Model 17,Home,Oakwell,75.95,EUR,316,China,True,2026-12-20
+818,SKU-00818,Sweater Model 17,Clothing,Novara,125.54,EUR,9,India,True,2026-09-01
+819,SKU-00819,Water Bottle Model 17,Sports,Northstar,50.55,EUR,144,France,True,2026-12-15
+820,SKU-00820,Cup Model 17,Kitchen,Everline,183.14,EUR,46,India,True,2026-08-07
+821,SKU-00821,Headphones Model 17,Electronics,Novara,516.16,EUR,402,China,True,2026-08-23
+822,SKU-00822,Mirror Model 17,Home,Novara,198.9,EUR,41,India,True,2026-05-25
+823,SKU-00823,Socks Model 17,Clothing,Brightway,101.14,EUR,240,India,True,2026-05-27
+824,SKU-00824,Backpack Model 17,Sports,Northstar,98.49,EUR,62,India,False,2026-08-08
+825,SKU-00825,Knife Set Model 17,Kitchen,Northstar,185.72,EUR,101,China,True,2026-09-22
+826,SKU-00826,Tablet Model 17,Electronics,Oakwell,1473.26,EUR,199,France,True,2026-03-21
+827,SKU-00827,Clock Model 17,Home,Brightway,183.42,EUR,266,Germany,True,2026-08-21
+828,SKU-00828,Shirt Model 17,Clothing,Novara,78.21,EUR,454,Germany,True,2026-02-08
+829,SKU-00829,Running Shoes Model 17,Sports,Novara,160.06,EUR,7,India,True,2026-10-04
+830,SKU-00830,Blender Model 17,Kitchen,Everline,101.97,EUR,4,Germany,False,2026-12-20
+831,SKU-00831,Router Model 17,Electronics,Northstar,236.71,EUR,127,India,False,2026-02-22
+832,SKU-00832,Curtain Model 17,Home,Northstar,156.57,EUR,30,France,True,2026-12-18
+833,SKU-00833,Shorts Model 17,Clothing,Everline,198.91,EUR,249,India,True,2026-09-26
+834,SKU-00834,Resistance Band Model 17,Sports,Novara,162.94,EUR,412,China,True,2026-01-23
+835,SKU-00835,Toaster Model 17,Kitchen,Everline,97.55,EUR,128,Germany,False,2026-12-15
+836,SKU-00836,Webcam Model 17,Electronics,Brightway,840.74,EUR,356,China,True,2026-10-06
+837,SKU-00837,Rug Model 17,Home,Novara,138.19,EUR,374,China,True,2026-10-28
+838,SKU-00838,Coat Model 17,Clothing,Northstar,140.86,EUR,271,India,False,2026-05-27
+839,SKU-00839,Gym Bag Model 17,Sports,Novara,69.52,EUR,232,Germany,False,2026-12-06
+840,SKU-00840,Kettle Model 17,Kitchen,Brightway,221.32,EUR,438,France,True,2026-06-24
+841,SKU-00841,Speaker Model 17,Electronics,Brightway,99.7,EUR,419,China,True,2026-09-22
+842,SKU-00842,Desk Model 17,Home,Brightway,126.9,EUR,78,Italy,True,2026-06-14
+843,SKU-00843,Hat Model 17,Clothing,Northstar,162.02,EUR,49,Italy,True,2026-01-27
+844,SKU-00844,Skipping Rope Model 17,Sports,Everline,234.76,EUR,447,Germany,True,2026-02-16
+845,SKU-00845,Bowl Model 17,Kitchen,Northstar,51.95,EUR,292,China,False,2026-09-20
+846,SKU-00846,Charger Model 17,Electronics,Novara,1053.46,EUR,25,France,True,2026-10-23
+847,SKU-00847,Cabinet Model 17,Home,Everline,22.36,EUR,335,China,True,2026-08-26
+848,SKU-00848,Scarf Model 17,Clothing,Novara,161.53,EUR,285,China,True,2026-12-02
+849,SKU-00849,Exercise Mat Model 17,Sports,Novara,206.79,EUR,270,Germany,True,2026-05-03
+850,SKU-00850,Cutting Board Model 17,Kitchen,Brightway,236.43,EUR,49,Germany,True,2026-09-13
+851,SKU-00851,Laptop Model 18,Electronics,Brightway,288.24,EUR,336,India,True,2026-09-24
+852,SKU-00852,Chair Model 18,Home,Northstar,141.74,EUR,392,Italy,True,2026-11-15
+853,SKU-00853,T-shirt Model 18,Clothing,Oakwell,177.12,EUR,452,Germany,True,2026-03-18
+854,SKU-00854,Yoga Mat Model 18,Sports,Novara,103.38,EUR,336,India,False,2026-06-11
+855,SKU-00855,Pan Model 18,Kitchen,Novara,139.77,EUR,432,France,False,2026-11-14
+856,SKU-00856,Monitor Model 18,Electronics,Novara,1240.1,EUR,311,India,True,2026-07-25
+857,SKU-00857,Table Model 18,Home,Novara,139.81,EUR,184,China,False,2026-07-01
+858,SKU-00858,Jeans Model 18,Clothing,Novara,182.95,EUR,305,Germany,True,2026-05-01
+859,SKU-00859,Football Model 18,Sports,Everline,78.58,EUR,109,France,True,2026-12-27
+860,SKU-00860,Pot Model 18,Kitchen,Brightway,72.61,EUR,261,Italy,True,2026-02-02
+861,SKU-00861,Keyboard Model 18,Electronics,Everline,693.25,EUR,70,France,True,2026-10-08
+862,SKU-00862,Lamp Model 18,Home,Novara,62.08,EUR,47,Italy,False,2026-10-07
+863,SKU-00863,Jacket Model 18,Clothing,Novara,184.9,EUR,405,China,True,2026-08-27
+864,SKU-00864,Tennis Racket Model 18,Sports,Brightway,225.26,EUR,419,Germany,True,2026-01-24
+865,SKU-00865,Plate Model 18,Kitchen,Oakwell,203.04,EUR,40,Germany,True,2026-06-27
+866,SKU-00866,Mouse Model 18,Electronics,Northstar,654.29,EUR,445,India,True,2026-11-25
+867,SKU-00867,Shelf Model 18,Home,Northstar,159.89,EUR,156,Italy,True,2026-06-18
+868,SKU-00868,Sweater Model 18,Clothing,Novara,143.4,EUR,257,India,True,2026-01-22
+869,SKU-00869,Water Bottle Model 18,Sports,Oakwell,184.24,EUR,497,China,True,2026-04-14
+870,SKU-00870,Cup Model 18,Kitchen,Oakwell,76.0,EUR,75,India,True,2026-02-16
+871,SKU-00871,Headphones Model 18,Electronics,Northstar,859.3,EUR,280,China,True,2026-02-13
+872,SKU-00872,Mirror Model 18,Home,Everline,127.95,EUR,390,India,False,2026-09-07
+873,SKU-00873,Socks Model 18,Clothing,Brightway,124.53,EUR,100,Italy,True,2026-04-03
+874,SKU-00874,Backpack Model 18,Sports,Oakwell,70.23,EUR,165,Italy,True,2026-02-22
+875,SKU-00875,Knife Set Model 18,Kitchen,Novara,106.33,EUR,178,India,True,2026-06-20
+876,SKU-00876,Tablet Model 18,Electronics,Novara,984.84,EUR,86,France,False,2026-10-05
+877,SKU-00877,Clock Model 18,Home,Everline,112.91,EUR,102,France,True,2026-12-28
+878,SKU-00878,Shirt Model 18,Clothing,Northstar,26.02,EUR,124,Italy,True,2026-05-01
+879,SKU-00879,Running Shoes Model 18,Sports,Northstar,89.1,EUR,156,China,False,2026-01-11
+880,SKU-00880,Blender Model 18,Kitchen,Brightway,56.21,EUR,108,India,True,2026-09-16
+881,SKU-00881,Router Model 18,Electronics,Everline,936.45,EUR,355,Germany,False,2026-10-22
+882,SKU-00882,Curtain Model 18,Home,Novara,134.07,EUR,87,Germany,True,2026-04-26
+883,SKU-00883,Shorts Model 18,Clothing,Novara,175.65,EUR,27,China,True,2026-02-13
+884,SKU-00884,Resistance Band Model 18,Sports,Novara,166.79,EUR,442,Germany,True,2026-05-28
+885,SKU-00885,Toaster Model 18,Kitchen,Oakwell,221.43,EUR,118,China,True,2026-06-16
+886,SKU-00886,Webcam Model 18,Electronics,Brightway,1300.83,EUR,45,India,True,2026-09-15
+887,SKU-00887,Rug Model 18,Home,Northstar,142.37,EUR,20,India,True,2026-06-16
+888,SKU-00888,Coat Model 18,Clothing,Everline,101.38,EUR,9,France,True,2026-06-21
+889,SKU-00889,Gym Bag Model 18,Sports,Brightway,79.07,EUR,141,Germany,True,2026-07-27
+890,SKU-00890,Kettle Model 18,Kitchen,Brightway,247.64,EUR,485,France,True,2026-03-11
+891,SKU-00891,Speaker Model 18,Electronics,Everline,1346.28,EUR,44,China,True,2026-07-08
+892,SKU-00892,Desk Model 18,Home,Oakwell,145.36,EUR,496,France,True,2026-08-18
+893,SKU-00893,Hat Model 18,Clothing,Everline,37.28,EUR,297,Italy,True,2026-03-10
+894,SKU-00894,Skipping Rope Model 18,Sports,Brightway,173.69,EUR,465,India,False,2026-03-21
+895,SKU-00895,Bowl Model 18,Kitchen,Everline,233.59,EUR,162,Germany,True,2026-03-11
+896,SKU-00896,Charger Model 18,Electronics,Everline,1260.09,EUR,372,Germany,True,2026-07-14
+897,SKU-00897,Cabinet Model 18,Home,Novara,79.32,EUR,77,India,True,2026-03-06
+898,SKU-00898,Scarf Model 18,Clothing,Brightway,11.42,EUR,315,France,True,2026-10-08
+899,SKU-00899,Exercise Mat Model 18,Sports,Northstar,61.57,EUR,183,Germany,False,2026-03-17
+900,SKU-00900,Cutting Board Model 18,Kitchen,Oakwell,212.3,EUR,364,France,True,2026-07-16
+901,SKU-00901,Laptop Model 19,Electronics,Everline,713.4,EUR,98,India,True,2026-07-25
+902,SKU-00902,Chair Model 19,Home,Novara,242.36,EUR,486,China,True,2026-12-22
+903,SKU-00903,T-shirt Model 19,Clothing,Everline,247.12,EUR,33,India,False,2026-10-16
+904,SKU-00904,Yoga Mat Model 19,Sports,Oakwell,173.53,EUR,454,India,False,2026-07-25
+905,SKU-00905,Pan Model 19,Kitchen,Oakwell,15.25,EUR,368,France,False,2026-10-24
+906,SKU-00906,Monitor Model 19,Electronics,Brightway,860.04,EUR,268,Germany,True,2026-08-15
+907,SKU-00907,Table Model 19,Home,Northstar,207.62,EUR,449,India,False,2026-12-02
+908,SKU-00908,Jeans Model 19,Clothing,Brightway,141.64,EUR,391,Germany,True,2026-05-15
+909,SKU-00909,Football Model 19,Sports,Novara,102.52,EUR,396,France,False,2026-03-14
+910,SKU-00910,Pot Model 19,Kitchen,Northstar,77.13,EUR,353,Italy,True,2026-08-27
+911,SKU-00911,Keyboard Model 19,Electronics,Northstar,970.92,EUR,369,Italy,True,2026-03-25
+912,SKU-00912,Lamp Model 19,Home,Brightway,148.43,EUR,69,China,False,2026-06-15
+913,SKU-00913,Jacket Model 19,Clothing,Oakwell,11.1,EUR,302,India,False,2026-02-09
+914,SKU-00914,Tennis Racket Model 19,Sports,Everline,84.4,EUR,367,Germany,True,2026-02-23
+915,SKU-00915,Plate Model 19,Kitchen,Novara,115.1,EUR,43,Italy,False,2026-12-26
+916,SKU-00916,Mouse Model 19,Electronics,Brightway,1462.91,EUR,486,India,False,2026-09-13
+917,SKU-00917,Shelf Model 19,Home,Everline,15.76,EUR,467,France,True,2026-03-28
+918,SKU-00918,Sweater Model 19,Clothing,Northstar,40.43,EUR,214,France,True,2026-12-25
+919,SKU-00919,Water Bottle Model 19,Sports,Novara,240.44,EUR,320,India,True,2026-03-07
+920,SKU-00920,Cup Model 19,Kitchen,Novara,5.87,EUR,6,China,False,2026-08-18
+921,SKU-00921,Headphones Model 19,Electronics,Brightway,1212.14,EUR,451,China,True,2026-04-19
+922,SKU-00922,Mirror Model 19,Home,Oakwell,166.57,EUR,209,China,True,2026-10-20
+923,SKU-00923,Socks Model 19,Clothing,Brightway,6.61,EUR,142,Italy,True,2026-01-06
+924,SKU-00924,Backpack Model 19,Sports,Novara,41.32,EUR,18,India,True,2026-11-19
+925,SKU-00925,Knife Set Model 19,Kitchen,Novara,210.31,EUR,169,Germany,True,2026-02-14
+926,SKU-00926,Tablet Model 19,Electronics,Everline,1490.63,EUR,344,France,True,2026-08-24
+927,SKU-00927,Clock Model 19,Home,Northstar,146.85,EUR,47,France,True,2026-06-13
+928,SKU-00928,Shirt Model 19,Clothing,Oakwell,205.96,EUR,431,Italy,True,2026-05-16
+929,SKU-00929,Running Shoes Model 19,Sports,Novara,37.96,EUR,168,Italy,False,2026-09-07
+930,SKU-00930,Blender Model 19,Kitchen,Brightway,175.48,EUR,29,Germany,True,2026-08-24
+931,SKU-00931,Router Model 19,Electronics,Novara,1034.54,EUR,218,Italy,True,2026-05-17
+932,SKU-00932,Curtain Model 19,Home,Brightway,145.91,EUR,181,India,False,2026-09-24
+933,SKU-00933,Shorts Model 19,Clothing,Oakwell,159.81,EUR,413,India,True,2026-12-10
+934,SKU-00934,Resistance Band Model 19,Sports,Northstar,244.92,EUR,60,Germany,False,2026-11-26
+935,SKU-00935,Toaster Model 19,Kitchen,Everline,33.89,EUR,409,Italy,False,2026-07-02
+936,SKU-00936,Webcam Model 19,Electronics,Brightway,504.02,EUR,412,India,True,2026-11-07
+937,SKU-00937,Rug Model 19,Home,Novara,174.05,EUR,404,Germany,True,2026-05-17
+938,SKU-00938,Coat Model 19,Clothing,Northstar,139.75,EUR,58,France,True,2026-07-24
+939,SKU-00939,Gym Bag Model 19,Sports,Northstar,144.39,EUR,426,India,True,2026-06-27
+940,SKU-00940,Kettle Model 19,Kitchen,Oakwell,87.79,EUR,469,China,True,2026-11-05
+941,SKU-00941,Speaker Model 19,Electronics,Oakwell,724.84,EUR,456,Italy,True,2026-08-26
+942,SKU-00942,Desk Model 19,Home,Northstar,204.47,EUR,427,Italy,True,2026-10-24
+943,SKU-00943,Hat Model 19,Clothing,Brightway,171.16,EUR,274,Germany,True,2026-10-22
+944,SKU-00944,Skipping Rope Model 19,Sports,Novara,86.27,EUR,33,India,True,2026-01-11
+945,SKU-00945,Bowl Model 19,Kitchen,Brightway,245.99,EUR,431,India,False,2026-03-20
+946,SKU-00946,Charger Model 19,Electronics,Novara,179.68,EUR,361,France,True,2026-05-14
+947,SKU-00947,Cabinet Model 19,Home,Everline,26.27,EUR,190,China,True,2026-04-17
+948,SKU-00948,Scarf Model 19,Clothing,Northstar,79.07,EUR,191,Germany,True,2026-02-15
+949,SKU-00949,Exercise Mat Model 19,Sports,Oakwell,128.97,EUR,463,Italy,True,2026-04-11
+950,SKU-00950,Cutting Board Model 19,Kitchen,Brightway,231.29,EUR,158,France,True,2026-02-27
+951,SKU-00951,Laptop Model 20,Electronics,Brightway,1473.5,EUR,346,India,True,2026-12-02
+952,SKU-00952,Chair Model 20,Home,Brightway,117.55,EUR,59,Germany,True,2026-01-22
+953,SKU-00953,T-shirt Model 20,Clothing,Northstar,212.79,EUR,170,China,True,2026-02-17
+954,SKU-00954,Yoga Mat Model 20,Sports,Novara,192.71,EUR,11,Italy,True,2026-11-07
+955,SKU-00955,Pan Model 20,Kitchen,Everline,83.62,EUR,146,France,True,2026-08-22
+956,SKU-00956,Monitor Model 20,Electronics,Everline,180.89,EUR,80,France,True,2026-01-20
+957,SKU-00957,Table Model 20,Home,Northstar,142.11,EUR,105,Italy,True,2026-09-11
+958,SKU-00958,Jeans Model 20,Clothing,Novara,71.41,EUR,293,India,True,2026-02-10
+959,SKU-00959,Football Model 20,Sports,Novara,155.25,EUR,276,China,True,2026-03-01
+960,SKU-00960,Pot Model 20,Kitchen,Northstar,120.33,EUR,54,China,True,2026-02-14
+961,SKU-00961,Keyboard Model 20,Electronics,Brightway,590.92,EUR,456,Italy,False,2026-10-12
+962,SKU-00962,Lamp Model 20,Home,Everline,81.55,EUR,365,Italy,True,2026-08-19
+963,SKU-00963,Jacket Model 20,Clothing,Oakwell,37.29,EUR,49,China,True,2026-11-21
+964,SKU-00964,Tennis Racket Model 20,Sports,Oakwell,179.0,EUR,240,India,True,2026-03-28
+965,SKU-00965,Plate Model 20,Kitchen,Novara,224.45,EUR,467,France,False,2026-03-23
+966,SKU-00966,Mouse Model 20,Electronics,Novara,1376.31,EUR,403,France,False,2026-08-01
+967,SKU-00967,Shelf Model 20,Home,Northstar,21.01,EUR,179,China,False,2026-03-10
+968,SKU-00968,Sweater Model 20,Clothing,Brightway,193.15,EUR,294,India,True,2026-07-27
+969,SKU-00969,Water Bottle Model 20,Sports,Northstar,180.0,EUR,166,Italy,True,2026-05-18
+970,SKU-00970,Cup Model 20,Kitchen,Brightway,117.94,EUR,211,India,True,2026-09-06
+971,SKU-00971,Headphones Model 20,Electronics,Oakwell,1460.97,EUR,33,France,True,2026-12-19
+972,SKU-00972,Mirror Model 20,Home,Oakwell,110.63,EUR,290,France,True,2026-03-22
+973,SKU-00973,Socks Model 20,Clothing,Brightway,169.05,EUR,428,China,True,2026-10-20
+974,SKU-00974,Backpack Model 20,Sports,Brightway,118.41,EUR,49,China,True,2026-05-13
+975,SKU-00975,Knife Set Model 20,Kitchen,Northstar,22.05,EUR,350,Italy,False,2026-06-16
+976,SKU-00976,Tablet Model 20,Electronics,Northstar,969.26,EUR,46,India,True,2026-10-25
+977,SKU-00977,Clock Model 20,Home,Northstar,160.85,EUR,387,India,True,2026-08-18
+978,SKU-00978,Shirt Model 20,Clothing,Brightway,76.42,EUR,295,China,True,2026-04-22
+979,SKU-00979,Running Shoes Model 20,Sports,Novara,219.97,EUR,291,France,False,2026-12-12
+980,SKU-00980,Blender Model 20,Kitchen,Brightway,247.62,EUR,4,Italy,False,2026-03-28
+981,SKU-00981,Router Model 20,Electronics,Novara,444.81,EUR,461,Italy,True,2026-01-23
+982,SKU-00982,Curtain Model 20,Home,Novara,142.21,EUR,56,France,True,2026-04-14
+983,SKU-00983,Shorts Model 20,Clothing,Oakwell,177.04,EUR,320,France,False,2026-07-13
+984,SKU-00984,Resistance Band Model 20,Sports,Everline,111.62,EUR,339,India,False,2026-03-07
+985,SKU-00985,Toaster Model 20,Kitchen,Novara,141.08,EUR,430,China,True,2026-05-28
+986,SKU-00986,Webcam Model 20,Electronics,Everline,1006.75,EUR,5,Germany,True,2026-03-24
+987,SKU-00987,Rug Model 20,Home,Oakwell,221.8,EUR,499,India,True,2026-03-21
+988,SKU-00988,Coat Model 20,Clothing,Oakwell,202.46,EUR,457,Italy,False,2026-10-06
+989,SKU-00989,Gym Bag Model 20,Sports,Oakwell,116.33,EUR,282,China,False,2026-06-08
+990,SKU-00990,Kettle Model 20,Kitchen,Brightway,50.52,EUR,3,Italy,False,2026-12-08
+991,SKU-00991,Speaker Model 20,Electronics,Novara,1069.63,EUR,210,Italy,True,2026-01-02
+992,SKU-00992,Desk Model 20,Home,Novara,144.2,EUR,57,Italy,False,2026-12-03
+993,SKU-00993,Hat Model 20,Clothing,Brightway,39.81,EUR,439,France,False,2026-09-03
+994,SKU-00994,Skipping Rope Model 20,Sports,Brightway,133.22,EUR,45,India,False,2026-11-24
+995,SKU-00995,Bowl Model 20,Kitchen,Northstar,167.62,EUR,350,Italy,True,2026-10-02
+996,SKU-00996,Charger Model 20,Electronics,Brightway,1355.86,EUR,398,Germany,False,2026-08-17
+997,SKU-00997,Cabinet Model 20,Home,Brightway,226.98,EUR,375,France,False,2026-06-26
+998,SKU-00998,Scarf Model 20,Clothing,Everline,77.18,EUR,18,Italy,True,2026-12-26
+999,SKU-00999,Exercise Mat Model 20,Sports,Northstar,143.11,EUR,322,China,True,2026-10-02
+1000,SKU-01000,Cutting Board Model 20,Kitchen,Novara,165.8,EUR,414,Italy,True,2026-05-16
