@@ -123,7 +123,7 @@ branch restrictions, pinned Action SHAs, immutable artifact promotion with STAGE
 and separate workspaces/storage. Do not allow arbitrary main commits to bypass STAGE.
 No secrets, automatic deployments or LIVE runs are configured here.
 
-## References
+## References 
 
 - [Free Edition limitations](https://docs.databricks.com/aws/en/getting-started/free-edition-limitations)
 - [Bundle configuration examples (serverless notebook jobs)](https://docs.databricks.com/aws/en/dev-tools/bundles/examples)
