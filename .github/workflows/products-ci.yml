@@ -154,5 +154,10 @@ jobs:
           databricks bundle validate -t dev
 
           # Enable after successful validation.
-          # databricks bundle deploy -t dev
+          echo "Deploying DEV bundle..."
+          databricks bundle deploy -t dev
+
+          echo "DEV deployment completed successfully."
+
+          # Keep execution disabled for now.
           # databricks bundle run -t dev products_elt
