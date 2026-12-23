@@ -1,0 +1,163 @@
+
+name: Products ELT CI/CD
+
+on:
+  push:
+    branches:
+      - main
+      - develop
+      - 'feature/**'
+      - 'release/**'
+      - 'hotfix/**'
+
+  pull_request:
+
+# Minimum GitHub permissions.
+# OAuth M2M does not require id-token: write.
+permissions:
+  contents: read
+
+jobs:
+
+  # ==========================================
+  # STAGE 1: CONTINUOUS INTEGRATION
+  # ==========================================
+
+  validate:
+    name: Validate Products ELT
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    env:
+      SPARK_LOCAL_IP: 127.0.0.1
+
+    steps:
+
+      - name: Checkout source code
+        uses: actions/checkout@v4
+        env:
+          GIT_CONFIG_COUNT: 1
+          GIT_CONFIG_KEY_0: init.defaultObjectFormat
+          GIT_CONFIG_VALUE_0: sha256
+        with:
+          persist-credentials: false
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Setup Java
+        uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Install dependencies
+        run: python -m pip install -r requirements-dev.txt
+
+      - name: Compile Python
+        run: python -m compileall -q src tests
+
+      - name: Run PySpark and configuration tests
+        run: python -m unittest discover -s tests -v
+
+
+  # ==========================================
+  # STAGE 2: DEV DEPLOYMENT
+  # ==========================================
+
+  deploy-dev:
+    name: Databricks DEV
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    # Execute only after successful CI validation.
+    needs: validate
+
+    # Never deploy during pull request validation.
+    # Only feature, release and hotfix branches.
+    if: |
+      github.event_name == 'push' &&
+      (
+        startsWith(github.ref, 'refs/heads/feature/') ||
+        startsWith(github.ref, 'refs/heads/release/') ||
+        startsWith(github.ref, 'refs/heads/hotfix/')
+      )
+
+    # Load environment-specific credentials.
+    environment: dev
+
+    # Prevent simultaneous DEV deployments.
+    concurrency:
+      group: products-elt-dev
+      cancel-in-progress: false
+
+    steps:
+
+      - name: Checkout source code
+        uses: actions/checkout@v4
+        env:
+          GIT_CONFIG_COUNT: 1
+          GIT_CONFIG_KEY_0: init.defaultObjectFormat
+          GIT_CONFIG_VALUE_0: sha256
+        with:
+          persist-credentials: false
+
+      - name: Install Databricks CLI
+        uses: databricks/setup-cli@29d6ef6fff8633171b332ddf59dcf0989cb3c42f
+        with:
+          version: '1.33.0'
+
+      # Credentials are available only in this step.
+      - name: Authenticate and validate DEV bundle
+        env:
+          DATABRICKS_AUTH_TYPE: oauth-m2m
+          DATABRICKS_HOST: ${{ vars.DATABRICKS_HOST }}
+          DATABRICKS_CLIENT_ID: ${{ vars.DATABRICKS_CLIENT_ID }}
+          DATABRICKS_CLIENT_SECRET: ${{ secrets.DATABRICKS_CLIENT_SECRET }}
+
+        run: |
+          set -euo pipefail
+
+          echo "Requesting scoped OAuth access token..."
+
+          # Explicitly request only the approved scopes.
+          DATABRICKS_TOKEN=$(curl \
+            --fail \
+            --silent \
+            --show-error \
+            --request POST \
+            --url "${DATABRICKS_HOST%/}/oidc/v1/token" \
+            --user "${DATABRICKS_CLIENT_ID}:${DATABRICKS_CLIENT_SECRET}" \
+            --data-urlencode "grant_type=client_credentials" \
+            --data-urlencode "scope=workspace jobs files" \
+            | jq -er '.access_token | strings | select(length > 0)')
+
+          # Register the generated token as a masked secret.
+          echo "::add-mask::${DATABRICKS_TOKEN}"
+
+          # Pass the short-lived OAuth bearer token to the CLI.
+          export DATABRICKS_TOKEN
+          export DATABRICKS_AUTH_TYPE=pat
+
+          # Avoid conflicting credential configurations.
+          unset DATABRICKS_CLIENT_ID
+          unset DATABRICKS_CLIENT_SECRET
+
+          echo "Verifying Databricks authentication..."
+          databricks current-user me > /dev/null
+
+          echo "Authentication successful."
+
+          echo "Validating DEV bundle..."
+          databricks bundle validate -t dev
+
+          # Enable after successful validation.
+          echo "Deploying DEV bundle..."
+          databricks bundle deploy -t dev
+
+          echo "DEV deployment completed successfully."
+
+          # Keep execution disabled for now.
+          databricks bundle run -t dev products_elt
