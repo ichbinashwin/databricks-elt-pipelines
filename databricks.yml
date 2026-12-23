@@ -1,0 +1,25 @@
+# Declarative Automation Bundle: three logical targets, one Free Edition workspace.
+bundle:
+  name: products-elt
+include:
+  - resources/*.yml
+# The CLI profile supplies the host and authentication; never commit credentials.
+workspace:
+  root_path: /Workspace/Users/${workspace.current_user.userName}/.bundle/${bundle.name}/${bundle.target}
+variables:
+  catalog:
+    description: Target Unity Catalog (must be bootstrapped separately)
+targets:
+  dev:
+    default: true
+    mode: development
+    variables:
+      catalog: product_dev
+  stage:
+    mode: production
+    variables:
+      catalog: product_stage
+  live:
+    mode: production
+    variables:
+      catalog: product_live
