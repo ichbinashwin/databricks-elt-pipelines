@@ -1,6 +1,6 @@
-name: Products ELT CI
 
-# CI is intentionally credential-free and never deploys any target.
+name: Products ELT CI/CD
+
 on:
   push:
     branches:
@@ -9,36 +9,123 @@ on:
       - 'feature/**'
       - 'release/**'
       - 'hotfix/**'
+
   pull_request:
 
+# Minimum GitHub permissions.
+# OAuth M2M does not require id-token: write.
 permissions:
   contents: read
 
 jobs:
+
+  # ==========================================
+  # STAGE 1: CONTINUOUS INTEGRATION
+  # ==========================================
+
   validate:
+    name: Validate Products ELT
     runs-on: ubuntu-latest
     timeout-minutes: 15
+
     env:
       SPARK_LOCAL_IP: 127.0.0.1
+
     steps:
-      - uses: actions/checkout@v4
+
+      - name: Checkout source code
+        uses: actions/checkout@v4
         env:
           GIT_CONFIG_COUNT: 1
           GIT_CONFIG_KEY_0: init.defaultObjectFormat
           GIT_CONFIG_VALUE_0: sha256
         with:
-          ref: ${{ github.ref }}
           persist-credentials: false
-      - uses: actions/setup-python@v5
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - uses: actions/setup-java@v5
+
+      - name: Setup Java
+        uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: '17'
-      - name: Install local test dependencies
+
+      - name: Install dependencies
         run: python -m pip install -r requirements-dev.txt
+
       - name: Compile Python
         run: python -m compileall -q src tests
-      - name: Validate configuration and exercise Spark transformations
+
+      - name: Run PySpark and configuration tests
         run: python -m unittest discover -s tests -v
+
+
+  # ==========================================
+  # STAGE 2: DEV DEPLOYMENT
+  # ==========================================
+
+  deploy-dev:
+    name: Databricks DEV
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    # Execute only after successful CI validation.
+    needs: validate
+
+    # Never deploy during pull request validation.
+    # Only feature, release and hotfix branches.
+    if: |
+      github.event_name == 'push' &&
+      (
+        startsWith(github.ref, 'refs/heads/feature/') ||
+        startsWith(github.ref, 'refs/heads/release/') ||
+        startsWith(github.ref, 'refs/heads/hotfix/')
+      )
+
+    # Load environment-specific credentials.
+    environment: dev
+
+    # Prevent simultaneous DEV deployments.
+    concurrency:
+      group: databricks-products-dev
+      cancel-in-progress: false
+
+    steps:
+
+      - name: Checkout source code
+        uses: actions/checkout@v4
+        env:
+          GIT_CONFIG_COUNT: 1
+          GIT_CONFIG_KEY_0: init.defaultObjectFormat
+          GIT_CONFIG_VALUE_0: sha256
+        with:
+          persist-credentials: false
+
+      - name: Install Databricks CLI
+        uses: databricks/setup-cli@29d6ef6fff8633171b332ddf59dcf0989cb3c42f
+        with:
+          version: '1.33.0'
+
+      # Credentials are available only in this step.
+      - name: Authenticate and validate DEV bundle
+        env:
+          DATABRICKS_AUTH_TYPE: oauth-m2m
+          DATABRICKS_HOST: ${{ vars.DATABRICKS_HOST }}
+          DATABRICKS_CLIENT_ID: ${{ vars.DATABRICKS_CLIENT_ID }}
+          DATABRICKS_CLIENT_SECRET: ${{ secrets.DATABRICKS_CLIENT_SECRET }}
+        run: |
+          echo "Verifying Databricks authentication..."
+          databricks current-user me > /dev/null
+
+          echo "Validating DEV bundle..."
+          databricks bundle validate -t dev
+
+          # Enable deployment after successful validation.
+          # databricks bundle deploy -t dev
+
+          # Enable ELT execution after data permissions are ready.
+          # databricks bundle run -t dev products_elt
+

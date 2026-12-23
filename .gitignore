@@ -4,5 +4,6 @@ __pycache__/
 .databricks/
 .databrickscfg
 .env
+.env*
 spark-warehouse/
 derby.log
