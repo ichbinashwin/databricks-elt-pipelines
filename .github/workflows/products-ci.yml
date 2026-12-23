@@ -116,16 +116,43 @@ jobs:
           DATABRICKS_HOST: ${{ vars.DATABRICKS_HOST }}
           DATABRICKS_CLIENT_ID: ${{ vars.DATABRICKS_CLIENT_ID }}
           DATABRICKS_CLIENT_SECRET: ${{ secrets.DATABRICKS_CLIENT_SECRET }}
+
         run: |
+          set -euo pipefail
+
+          echo "Requesting scoped OAuth access token..."
+
+          # Explicitly request only the approved scopes.
+          DATABRICKS_TOKEN=$(curl \
+            --fail \
+            --silent \
+            --show-error \
+            --request POST \
+            --url "${DATABRICKS_HOST%/}/oidc/v1/token" \
+            --user "${DATABRICKS_CLIENT_ID}:${DATABRICKS_CLIENT_SECRET}" \
+            --data-urlencode "grant_type=client_credentials" \
+            --data-urlencode "scope=workspace jobs files" \
+            | jq -er '.access_token | strings | select(length > 0)')
+
+          # Register the generated token as a masked secret.
+          echo "::add-mask::${DATABRICKS_TOKEN}"
+
+          # Pass the short-lived OAuth bearer token to the CLI.
+          export DATABRICKS_TOKEN
+          export DATABRICKS_AUTH_TYPE=pat
+
+          # Avoid conflicting credential configurations.
+          unset DATABRICKS_CLIENT_ID
+          unset DATABRICKS_CLIENT_SECRET
+
           echo "Verifying Databricks authentication..."
           databricks current-user me > /dev/null
+
+          echo "Authentication successful."
 
           echo "Validating DEV bundle..."
           databricks bundle validate -t dev
 
-          # Enable deployment after successful validation.
+          # Enable after successful validation.
           # databricks bundle deploy -t dev
-
-          # Enable ELT execution after data permissions are ready.
           # databricks bundle run -t dev products_elt
-
