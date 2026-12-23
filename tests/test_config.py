@@ -80,7 +80,7 @@ class BundleTests(unittest.TestCase):
         # Prevent simultaneous DEV deployments.
         self.assertEqual(
             dev["concurrency"]["group"],
-            "databricks-products-dev"
+            "products-elt-dev"
         )
 
         self.assertEqual(
