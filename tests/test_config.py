@@ -25,11 +25,96 @@ class BundleTests(unittest.TestCase):
             self.assertNotIn("existing_cluster_id", task)
             self.assertNotIn("new_cluster", task)
 
-    def test_ci_is_validation_only(self):
-        workflow = yaml.load((ROOT / ".github/workflows/products-ci.yml").read_text(),
-                             Loader=yaml.BaseLoader)
-        self.assertEqual(workflow["permissions"], {"contents": "read"})
-        self.assertEqual(set(workflow["jobs"]), {"validate"})
-        self.assertNotIn("environment", workflow["jobs"]["validate"])
-        for step in workflow["jobs"]["validate"]["steps"]:
-            self.assertNotIn("databricks bundle deploy", step.get("run", ""))
+    
+    def test_cicd_security_policy(self):
+        """Validate Extended GitFlow and CI/CD security controls."""
+
+        workflow_path = ROOT / ".github/workflows/products-ci.yml"
+
+        workflow = yaml.load(
+            workflow_path.read_text(),
+            Loader=yaml.BaseLoader
+        )
+
+        # Only the expected CI and DEV jobs are permitted.
+        self.assertEqual(
+            set(workflow["jobs"]),
+            {"validate", "deploy-dev"}
+        )
+
+        # Enforce least privilege at workflow level.
+        self.assertEqual(
+            workflow["permissions"],
+            {"contents": "read"}
+        )
+
+        ci = workflow["jobs"]["validate"]
+        dev = workflow["jobs"]["deploy-dev"]
+
+        # CI must remain credential-free.
+        self.assertNotIn("environment", ci)
+        self.assertNotIn("secrets.", str(ci))
+        self.assertNotIn("DATABRICKS_CLIENT_SECRET", str(ci))
+
+        # DEV deployment must depend on successful CI.
+        self.assertEqual(dev["needs"], "validate")
+
+        # DEV must use the protected dev environment.
+        self.assertEqual(dev["environment"], "dev")
+
+        # Validate the expected branch and event policy.
+        expected_condition = """
+            github.event_name == 'push' &&
+            (
+                startsWith(github.ref, 'refs/heads/feature/') ||
+                startsWith(github.ref, 'refs/heads/release/') ||
+                startsWith(github.ref, 'refs/heads/hotfix/')
+            )
+        """
+
+        self.assertEqual(
+            "".join(dev["if"].split()),
+            "".join(expected_condition.split())
+        )
+
+        # Prevent simultaneous DEV deployments.
+        self.assertEqual(
+            dev["concurrency"]["group"],
+            "databricks-products-dev"
+        )
+
+        self.assertEqual(
+            dev["concurrency"]["cancel-in-progress"],
+            "false"
+        )
+
+        # Verify OAuth M2M authentication configuration.
+        auth_steps = [
+            step for step in dev["steps"]
+            if step.get("env", {}).get("DATABRICKS_AUTH_TYPE")
+            == "oauth-m2m"
+        ]
+
+        self.assertEqual(len(auth_steps), 1)
+
+        auth_env = auth_steps[0]["env"]
+
+        self.assertEqual(
+            auth_env["DATABRICKS_HOST"],
+            "${{ vars.DATABRICKS_HOST }}"
+        )
+
+        self.assertEqual(
+            auth_env["DATABRICKS_CLIENT_ID"],
+            "${{ vars.DATABRICKS_CLIENT_ID }}"
+        )
+
+        self.assertEqual(
+            auth_env["DATABRICKS_CLIENT_SECRET"],
+            "${{ secrets.DATABRICKS_CLIENT_SECRET }}"
+        )
+
+        # Do not allow STAGE or LIVE jobs at this phase.
+        self.assertNotIn("deploy-stage", workflow["jobs"])
+        self.assertNotIn("deploy-live", workflow["jobs"])
+
